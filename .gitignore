@@ -5,6 +5,3 @@
 uploads/*
 !uploads/.htaccess
 !uploads/.gitkeep
-
-.vercel
-.env*
