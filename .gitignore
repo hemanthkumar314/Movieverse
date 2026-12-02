@@ -1,0 +1,10 @@
+.env*
+!.env.example
+.local/
+.vercel/
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+.vercel
+.env*

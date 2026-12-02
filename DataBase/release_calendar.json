@@ -1,0 +1,568 @@
+[
+  {
+    "title": "28 Years Later: The Bone Temple",
+    "date": "2026-01-16",
+    "source_path": "/movie/28-Years-Later-The-Bone-Temple-(2026)",
+    "imdb_id": "tt32141377"
+  },
+  {
+    "title": "Cosmic Princess Kaguya!",
+    "date": "2026-01-22",
+    "source_path": "/movie/Cosmic-Princess-Kaguya-(2026-Japan)",
+    "imdb_id": "tt38872297"
+  },
+  {
+    "title": "Send Help",
+    "date": "2026-01-30",
+    "source_path": "/movie/Send-Help-(2026)",
+    "imdb_id": "tt8036976"
+  },
+  {
+    "title": "Solo Mio",
+    "date": "2026-02-06",
+    "source_path": "/movie/Solo-Mio-(2026)",
+    "imdb_id": "tt32306991"
+  },
+  {
+    "title": "Stray Kids: The Dominate Experience",
+    "date": "2026-02-06",
+    "source_path": "/movie/Stray-Kids-The-DominATE-experience-(2026-South-Korea)",
+    "imdb_id": "tt39216314"
+  },
+  {
+    "title": "Crime 101",
+    "date": "2026-02-13",
+    "source_path": "/movie/Crime-101-(2026)",
+    "imdb_id": "tt32430579"
+  },
+  {
+    "title": "GOAT",
+    "date": "2026-02-13",
+    "source_path": "/movie/GOAT-(2026)",
+    "imdb_id": "tt27613895"
+  },
+  {
+    "title": "Blades of the Guardians",
+    "date": "2026-02-17",
+    "source_path": "/movie/Blades-of-the-Guardians-(2026-China)",
+    "imdb_id": "tt32649961"
+  },
+  {
+    "title": "Epic: Elvis Presley in Concert",
+    "date": "2026-02-20",
+    "source_path": "/movie/EpiC-Elvis-Presley-in-Concert-(2026)",
+    "imdb_id": "tt35003538"
+  },
+  {
+    "title": "How to Make a Killing",
+    "date": "2026-02-20",
+    "source_path": "/movie/How-to-Make-a-Killing-(2026)",
+    "imdb_id": "tt4357198"
+  },
+  {
+    "title": "I Can Only Imagine 2",
+    "date": "2026-02-20",
+    "source_path": "/movie/I-Can-Only-Imagine-2-(2026)",
+    "imdb_id": "tt34888646"
+  },
+  {
+    "title": "Night King",
+    "date": "2026-02-20",
+    "source_path": "/movie/Night-King-(2026-Hong-Kong)",
+    "imdb_id": "tt37284356"
+  },
+  {
+    "title": "Pegasus 3",
+    "date": "2026-02-27",
+    "source_path": "/movie/Pegasus-3-(2026-China)",
+    "imdb_id": "tt38035835"
+  },
+  {
+    "title": "Hoppers",
+    "date": "2026-03-06",
+    "source_path": "/movie/Hoppers-(2026)",
+    "imdb_id": "tt26443616"
+  },
+  {
+    "title": "Reminders of Him",
+    "date": "2026-03-13",
+    "source_path": "/movie/Reminders-of-Him-(2026)",
+    "imdb_id": "tt33714084"
+  },
+  {
+    "title": "Dhurandhar: The Revenge",
+    "date": "2026-03-19",
+    "source_path": "/movie/Dhurandhar-The-Revenge-(2026-India)",
+    "imdb_id": "tt39139925"
+  },
+  {
+    "title": "Project Hail Mary",
+    "date": "2026-03-20",
+    "source_path": "/movie/Project-Hail-Mary-(2026)",
+    "imdb_id": "tt12042730"
+  },
+  {
+    "title": "Ready or Not 2: Here I Come",
+    "date": "2026-03-20",
+    "source_path": "/movie/Ready-or-Not-2-Here-I-Come-(2026)",
+    "imdb_id": "tt33978029"
+  },
+  {
+    "title": "The Drama",
+    "date": "2026-04-03",
+    "source_path": "/movie/Drama-The-(2026)",
+    "imdb_id": "tt33071426"
+  },
+  {
+    "title": "Michael",
+    "date": "2026-04-24",
+    "source_path": "/movie/Michael-(2026)",
+    "imdb_id": "tt11378946"
+  },
+  {
+    "title": "Hokum",
+    "date": "2026-05-01",
+    "source_path": "/movie/Hokum-(2026)",
+    "imdb_id": "tt35672862"
+  },
+  {
+    "title": "The Sheep Detectives",
+    "date": "2026-05-08",
+    "source_path": "/movie/Sheep-Detectives-The-(2026)",
+    "imdb_id": "tt32565993"
+  },
+  {
+    "title": "Being Towards Death",
+    "date": "2026-05-15",
+    "source_path": "/movie/Being-Towards-Death-(2026-China)",
+    "imdb_id": "tt41332009"
+  },
+  {
+    "title": "Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe",
+    "date": "2026-05-15",
+    "source_path": "/movie/Mobile-Suit-Gundam-Hathaway-The-Sorcery-of-Nymph-Circe-(2026-Japan)",
+    "imdb_id": "tt32915652"
+  },
+  {
+    "title": "Vanishing Point",
+    "date": "2026-05-15",
+    "source_path": "/movie/Vanishing-Point-(2026-China)",
+    "imdb_id": "tt34885279"
+  },
+  {
+    "title": "I Love Boosters",
+    "date": "2026-05-22",
+    "source_path": "/movie/I-Love-Boosters-(2026)",
+    "imdb_id": "tt30827810"
+  },
+  {
+    "title": "Star Wars: The Mandalorian and Grogu",
+    "date": "2026-05-22",
+    "source_path": "/movie/Star-Wars-The-Mandalorian-and-Grogu-(2026)",
+    "imdb_id": "tt30825738"
+  },
+  {
+    "title": "Tuner",
+    "date": "2026-05-22",
+    "source_path": "/movie/Tuner-(2026)",
+    "imdb_id": "tt33296751"
+  },
+  {
+    "title": "Backrooms",
+    "date": "2026-05-29",
+    "source_path": "/movie/Backrooms-(2026)",
+    "imdb_id": "tt26657236"
+  },
+  {
+    "title": "Pressure",
+    "date": "2026-05-29",
+    "source_path": "/movie/Pressure-(2026-United-Kingdom)",
+    "imdb_id": "tt32547691"
+  },
+  {
+    "title": "The Amazing Digital Circus: The Last Act",
+    "date": "2026-06-04",
+    "source_path": "/movie/Amazing-Digital-Circus-The-The-Last-Act-(2026)",
+    "imdb_id": "tt41635245"
+  },
+  {
+    "title": "Masters of the Universe",
+    "date": "2026-06-05",
+    "source_path": "/movie/Masters-of-the-Universe-(2026)",
+    "imdb_id": "tt0427340"
+  },
+  {
+    "title": "Disclosure Day",
+    "date": "2026-06-12",
+    "source_path": "/movie/Disclosure-Day-(2026)",
+    "imdb_id": "tt15047880"
+  },
+  {
+    "title": "Toy Story 5",
+    "date": "2026-06-19",
+    "source_path": "/movie/Toy-Story-5-(2026)",
+    "imdb_id": "tt29355505"
+  },
+  {
+    "title": "The Invite",
+    "date": "2026-06-26",
+    "source_path": "/movie/Invite-The-(2026)",
+    "imdb_id": "tt14173636"
+  },
+  {
+    "title": "I Know Who You Are",
+    "date": "2026-07-02",
+    "source_path": "/movie/I-Know-Who-You-Are-(2026-China)",
+    "imdb_id": "tt32634330"
+  },
+  {
+    "title": "Young Washington",
+    "date": "2026-07-03",
+    "source_path": "/movie/Young-Washington-(2026)",
+    "imdb_id": "tt32104007"
+  },
+  {
+    "title": "The Odyssey",
+    "date": "2026-07-17",
+    "source_path": "/movie/Odyssey-The-(2026)",
+    "imdb_id": "tt33764258"
+  },
+  {
+    "title": "Hadestown: The Musical",
+    "date": "2026-07-24",
+    "source_path": "/movie/Hadestown-The-Musical-(2026)",
+    "imdb_id": "tt36307021"
+  },
+  {
+    "title": "Spider-Man: Brand New Day",
+    "date": "2026-07-31",
+    "source_path": "/movie/Spider-Man-Brand-New-Day-(2026)",
+    "imdb_id": "tt22084616"
+  },
+  {
+    "title": "Tony",
+    "date": "2026-08-07",
+    "source_path": "/movie/Tony-(2026)",
+    "imdb_id": "tt33095251"
+  },
+  {
+    "title": "Buddy",
+    "date": "2026-08-28",
+    "source_path": "/movie/Buddy-(2026)",
+    "imdb_id": "tt37281055"
+  },
+  {
+    "title": "Colony",
+    "date": "2026-08-28",
+    "source_path": "/movie/Colony-(2026-South-Korea)",
+    "imdb_id": "tt34385135"
+  },
+  {
+    "title": "Coyote vs. Acme",
+    "date": "2026-08-28",
+    "source_path": "/movie/Coyote-v-Acme-(2026)",
+    "imdb_id": "tt1756855"
+  },
+  {
+    "title": "By Any Means",
+    "date": "2026-09-04",
+    "source_path": "/movie/By-Any-Means-(2026)",
+    "imdb_id": "tt34379051"
+  },
+  {
+    "title": "Dear You",
+    "date": "2026-09-04",
+    "source_path": "/movie/Dear-You-(2026-China)",
+    "imdb_id": "tt41791573"
+  },
+  {
+    "title": "Hope",
+    "date": "2026-09-09",
+    "source_path": "/movie/Hope-(2026-South-Korea)",
+    "imdb_id": "tt27369017"
+  },
+  {
+    "title": "Resident Evil",
+    "date": "2026-09-18",
+    "source_path": "/movie/Resident-Evil-(2026)",
+    "imdb_id": "tt35538033"
+  },
+  {
+    "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "date": "2026-09-18",
+    "source_path": "/movie/Shaun-the-Sheep-The-Beast-of-Mossy-Bottom-(2026-United-Kingdom)",
+    "imdb_id": "tt36841161"
+  },
+  {
+    "title": "Forgotten Island",
+    "date": "2026-09-25",
+    "source_path": "/movie/Forgotten-Island-(2026)",
+    "imdb_id": "tt36583977"
+  },
+  {
+    "title": "Heart of the Beast",
+    "date": "2026-09-25",
+    "source_path": "/movie/Heart-of-the-Beast-(2026)",
+    "imdb_id": "tt7526136"
+  },
+  {
+    "title": "Primetime",
+    "date": "2026-09-25",
+    "source_path": "/movie/Primetime-(2026)",
+    "imdb_id": "tt34206385"
+  },
+  {
+    "title": "Naza",
+    "date": "2026-09-30",
+    "source_path": "/movie/Naza-(2026-United-Kingdom)",
+    "imdb_id": "tt44766123"
+  },
+  {
+    "title": "Digger",
+    "date": "2026-10-02",
+    "source_path": "/movie/Digger-(2026)",
+    "imdb_id": "tt31450459"
+  },
+  {
+    "title": "Drishyam: The Conclusion",
+    "date": "2026-10-02",
+    "source_path": "/movie/Drishyam-The-Conclusion-(2026-India)",
+    "imdb_id": "tt27050858"
+  },
+  {
+    "title": "Once Upon a Time in the Middle East",
+    "date": "2026-10-09",
+    "source_path": "/movie/Once-Upon-A-Time-In-The-Middle-East-(2026-China)",
+    "imdb_id": "tt34386754"
+  },
+  {
+    "title": "The Social Reckoning",
+    "date": "2026-10-09",
+    "source_path": "/movie/Social-Reckoning-The-(2026)",
+    "imdb_id": "tt37510326"
+  },
+  {
+    "title": "Jailer 2",
+    "date": "2026-10-15",
+    "source_path": "/movie/Jailer-2-(2026-India)",
+    "imdb_id": "tt33318732"
+  },
+  {
+    "title": "La bola negra",
+    "date": "2026-10-16",
+    "source_path": "/movie/bola-negra-La-(2026-Spain)",
+    "imdb_id": "tt35511966"
+  },
+  {
+    "title": "Sense and Sensibility",
+    "date": "2026-10-16",
+    "source_path": "/movie/Sense-and-Sensibility-(2026)",
+    "imdb_id": "tt13609648"
+  },
+  {
+    "title": "Whalefall",
+    "date": "2026-10-16",
+    "source_path": "/movie/Whalefall-(2026)",
+    "imdb_id": "tt28535715"
+  },
+  {
+    "title": "You Can See Everything",
+    "date": "2026-10-16",
+    "source_path": "/movie/You-Can-See-Everything-(2026)",
+    "imdb_id": "tt45368240"
+  },
+  {
+    "title": "Clayface",
+    "date": "2026-10-23",
+    "source_path": "/movie/Clayface-(2026)",
+    "imdb_id": "tt34890576"
+  },
+  {
+    "title": "Wicker",
+    "date": "2026-10-23",
+    "source_path": "/movie/Wicker-(2026)",
+    "imdb_id": "tt29611136"
+  },
+  {
+    "title": "Wildwood",
+    "date": "2026-10-23",
+    "source_path": "/movie/Wildwood-(2026)",
+    "imdb_id": "tt2056785"
+  },
+  {
+    "title": "Tad and the Magic Lamp",
+    "date": "2026-10-30",
+    "source_path": "/movie/Tadeo-Jones-4-(2026-Spain)",
+    "imdb_id": "tt36164852"
+  },
+  {
+    "title": "Drummer Boy",
+    "date": "2026-11-06",
+    "source_path": "/movie/Drummer-Boy-(2026)",
+    "imdb_id": "tt10098420"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "date": "2026-11-06",
+    "source_path": "/movie/Godzilla-Minus-Zero-(2026-Japan)",
+    "imdb_id": "tt34384661"
+  },
+  {
+    "title": "I Play Rocky",
+    "date": "2026-11-06",
+    "source_path": "/movie/I-Play-Rocky-(2026)",
+    "imdb_id": "tt11995650"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "date": "2026-11-06",
+    "source_path": "/movie/Cat-in-the-Hat-The-(2026)",
+    "imdb_id": "tt2321555"
+  },
+  {
+    "title": "Wild Horse Nine",
+    "date": "2026-11-06",
+    "source_path": "/movie/Wild-Horse-Nine-(2026-United-Kingdom)",
+    "imdb_id": "tt15799564"
+  },
+  {
+    "title": "Ghost Soldier",
+    "date": "2026-11-11",
+    "source_path": "/movie/Ghost-Soldier-(2026)",
+    "imdb_id": "tt38686316"
+  },
+  {
+    "title": "Ebenezer",
+    "date": "2026-11-13",
+    "source_path": "/movie/Ebenezer-(2026)",
+    "imdb_id": "tt38773219"
+  },
+  {
+    "title": "How to Rob a Bank",
+    "date": "2026-11-13",
+    "source_path": "/movie/How-to-Rob-a-Bank-(2026)",
+    "imdb_id": "tt35866986"
+  },
+  {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "date": "2026-11-20",
+    "source_path": "/movie/Hunger-Games-The-Sunrise-on-the-Reaping-(2026)",
+    "imdb_id": "tt32558705"
+  },
+  {
+    "title": "Hexed",
+    "date": "2026-11-25",
+    "source_path": "/movie/Disneys-Hexed-(2026)",
+    "imdb_id": "tt38077943"
+  },
+  {
+    "title": "Flavia",
+    "date": "2026-12-04",
+    "source_path": "/movie/Flavia-(2026)"
+  },
+  {
+    "title": "The Gallerist",
+    "date": "2026-12-04",
+    "source_path": "/movie/Gallerist-The-(2026)"
+  },
+  {
+    "title": "Violent Night 2",
+    "date": "2026-12-04",
+    "source_path": "/movie/Violent-Night-2-(2026)"
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "date": "2026-12-18",
+    "source_path": "/movie/Avengers-Doomsday-(2026)"
+  },
+  {
+    "title": "Dune: Part Three",
+    "date": "2026-12-18",
+    "source_path": "/movie/Dune-Part-Three-(2026)"
+  },
+  {
+    "title": "The Angry Birds Movie 3",
+    "date": "2026-12-23",
+    "source_path": "/movie/Angry-Birds-Movie-3-The-(2026)"
+  },
+  {
+    "title": "Artificial",
+    "date": "2026-12-25",
+    "source_path": "/movie/Artificial-(2026)"
+  },
+  {
+    "title": "Jumanji: Open World",
+    "date": "2026-12-25",
+    "source_path": "/movie/Jumanji-Open-World-(2026)"
+  },
+  {
+    "title": "Mr. Irrelevant",
+    "date": "2026-12-25",
+    "source_path": "/movie/Mr-Irrelevant-(2026)"
+  },
+  {
+    "title": "Werwulf",
+    "date": "2026-12-25",
+    "source_path": "/movie/Werwulf-(2026)"
+  },
+  {
+    "title": "Pendulum",
+    "date": "2027-01-01",
+    "source_path": "/movie/Pendulum-(2027)"
+  },
+  {
+    "title": "Cloud Girl",
+    "date": "2027-01-08",
+    "source_path": "/movie/Fille-dans-les-nuages-La-(2026-France)"
+  },
+  {
+    "title": "Children of Blood and Bone",
+    "date": "2027-01-15",
+    "source_path": "/movie/Children-of-Blood-and-Bone-(2027)"
+  },
+  {
+    "title": "The Beekeeper 2",
+    "date": "2027-01-15",
+    "source_path": "/movie/Beekeeper-2-The-(2027)"
+  },
+  {
+    "title": "Animal Friends",
+    "date": "2027-01-22",
+    "source_path": "/movie/Animal-Friends-(2027)"
+  },
+  {
+    "title": "Ice Age: Boiling Point",
+    "date": "2027-02-05",
+    "source_path": "/movie/Ice-Age-Boiling-Point-(2027)"
+  },
+  {
+    "title": "Narnia: The Magician’s Nephew",
+    "date": "2027-02-12",
+    "source_path": "/movie/Narnia-The-Magicians-Nephew-(2027)"
+  },
+  {
+    "title": "Sonic the Hedgehog 4",
+    "date": "2027-03-19",
+    "source_path": "/movie/Sonic-the-Hedgehog-4-(2027)"
+  },
+  {
+    "title": "The Legend of Zelda",
+    "date": "2027-04-30",
+    "source_path": "/movie/Legend-of-Zelda-The-(2027)"
+  },
+  {
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "date": "2027-06-18",
+    "source_path": "/movie/Spider-Man-Beyond-the-Spider-Verse-(2027)"
+  },
+  {
+    "title": "Shrek 5",
+    "date": "2027-06-30",
+    "source_path": "/movie/Shrek-5-(2027)"
+  },
+  {
+    "title": "Avengers: Secret Wars",
+    "date": "2027-12-17",
+    "source_path": "/movie/Avengers-Secret-Wars-(2027)"
+  }
+]

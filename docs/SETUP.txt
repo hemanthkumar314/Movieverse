@@ -1,0 +1,138 @@
+Movieverse local setup and verification
+=====================================
+
+Requirements
+- PHP with mysqli/mysqlnd, mbstring, fileinfo, session, and image inspection.
+- MySQL or MariaDB. Tested locally with XAMPP PHP 8.0.25/MariaDB 10.4.27;
+  these installed versions are test environments, not deployment choices.
+- Node.js is required only for the regression harness; no npm build is needed.
+
+Configuration
+Copy .env.example to .env.local and set DB_HOST, DB_PORT, DB_NAME, DB_USER,
+and DB_PASSWORD. The optional .env.local is ignored by Git. Server environment
+values take precedence. The app defaults to the original localhost/root/empty
+password configuration only for local compatibility. Use a dedicated database
+account and a maintained PHP/database release for any hosted environment.
+
+Fresh local database
+Start MySQL/MariaDB first. From the repository root:
+
+  & 'C:\xampp\php\php.exe' scripts/setup.php
+
+This creates the configured database if permitted, refuses to import into a
+nonempty database, imports the 79 seeded movies and empty account tables, and
+applies the migrations. There are no public/default login credentials.
+The database account running setup needs schema creation permissions. A host
+can create the empty database separately if CREATE DATABASE is restricted.
+
+Existing installation
+Back up the database, then run:
+
+  & 'C:\xampp\php\php.exe' scripts/migrate.php
+
+The migrations add unique username/email indexes, user_ratings, password_resets,
+and movie_reviews. They check for duplicate account identifiers before DDL.
+It invalidates plaintext administrator passwords, including the original
+published seeds. It does not delete existing users, movies, or hashed passwords.
+Use scripts/admin.php to assign a new administrator password afterward.
+
+The old rating handler overwrote movies.rating, the age classification.
+Migration 002 restores the classifications of five known movies where ID,
+title and year match the original catalog. For any other affected movies, use
+a trusted copy of the catalog. The old aggregate cannot recover individual votes.
+
+Local film catalog snapshots
+Migration 003 creates the source table for IMDb IDs, vote counts, worldwide
+gross, chart rank, and snapshot date. The CLI importer accepts a JSON snapshot
+with snapshot_date, release_year, and films. With the configured MovieVerse
+database available, run scripts/import_movie_catalog.php with the snapshot path
+to preview the import, then add --apply to insert the new records. The importer
+skips existing IMDb IDs and matching titles for the same release year.
+Keep IMDb non-commercial snapshots and their database exports private under
+.local. Review the source licensing before distributing any catalog data.
+
+Discover release calendar
+DataBase/release_calendar.json records published North American theatrical
+dates for catalog titles and selected upcoming films. Discover uses the
+current date in Asia/Kolkata, and Recent covers the previous three calendar
+months through today. Check The Numbers schedule and update the JSON when
+dates move or new films are announced.
+
+Create or reset an administrator
+Run scripts/admin.php with USERNAME and EMAIL as arguments. Supply the password
+as one line over stdin, never as a command-line argument. It must be 12-72 bytes.
+For a PowerShell prompt that hides the password during entry:
+
+  $adminSecret = Read-Host 'New administrator password' -AsSecureString
+  try {
+    $adminCredential = [System.Net.NetworkCredential]::new('', $adminSecret)
+    $adminCredential.Password | & 'C:\xampp\php\php.exe' scripts/admin.php 'Your Name' 'your-email@example.com'
+  } finally {
+    Remove-Variable adminCredential,adminSecret -ErrorAction SilentlyContinue
+  }
+
+An existing admin is updated only when both the name and email match the same
+record. The helper does not print the password. Normal users use Sign Up.
+
+Run a development preview
+From the repository root, using the protected router:
+
+  & 'C:\xampp\php\php.exe' -S 127.0.0.1:8088 -t . scripts/server.php
+
+Open http://127.0.0.1:8088/index.php. Stop with Ctrl+C. If PHP session storage is
+unwritable, set session.save_path to a private writable directory outside the
+public web root. The regression harness manages its own session directory.
+PHP's built-in server is for development only.
+
+Password recovery
+- Public recovery uses 30-minute, single-use tokens; only SHA-256 token hashes
+  are stored. A five-minute request cooldown applies per eligible user.
+- Set APP_URL to the fixed HTTPS public base URL and RESET_MAIL_FROM to a valid
+  sender. Configure a working PHP mail transport separately. Until both values
+  are valid, public recovery sends nothing and grants no password-change access.
+- Responses are generic for existing and nonexistent accounts. Tokens are not
+  printed, returned by the recovery form, or written to application logs.
+- Real mail delivery was not exercised in the regression suite.
+- Signed-in users/admins can change passwords from Account using their current
+  password. A password change/reset invalidates earlier authenticated sessions.
+- Admin recovery is handled by the local admin helper rather than public email.
+
+Regression tests
+On this Windows/XAMPP installation:
+
+  node tests/integration.cjs
+
+The harness starts a separate loopback-only MariaDB instance on 3307 using
+.local/mysql, creates a random movieverse_test_* database, launches a temporary
+PHP server on 8088, and tests real HTTP and database behavior. It drops only the
+database it generated, removes its image upload, and stops both processes.
+Existing XAMPP databases and their data directory are not used or modified.
+The private .local directory is ignored by Git; it contains database runtime
+files, synthetic test sessions, and regression-results.txt.
+
+Optional environment overrides: PHP_BIN, MYSQL_BASE, TEST_DB_PORT, TEST_HTTP_PORT.
+The current harness uses the Windows MariaDB mysql_install_db.exe utility.
+It requires free test ports and permission for localhost networking.
+
+Coverage includes hashed login, injection attempts, duplicate identities, CSRF,
+guest/user/admin permissions, session invalidation, current-password checks,
+reset token hashing/expiry/reuse/cooldown, repeat votes and score aggregation,
+    metadata preservation, written reviews, safe/unsafe/oversized uploads, output escaping, filters,
+movie updates/deletion, private-file restrictions, and repeat migrations.
+
+Deployment notes
+- Keep database credentials outside version control. Configure HTTPS, secure
+  session storage, persistent uploads, database backups, and server-side logs.
+- Apache deployments must allow the supplied .htaccess rules. For other servers,
+  explicitly deny .git/, .local/, .env*, DataBase/, includes/, scripts/, tests/,
+  docs/, SQL dumps, configuration files, and internal review notes. Serve only
+  the application entry pages and known static asset directories.
+- Prevent PHP/script execution in uploads/ and images/ on the actual host.
+- The development router enforces its own public-file allowlist. Do not deploy
+  by serving the repository with an unrestricted generic file server.
+- Run migrations before serving this code. Readiness of a production server,
+  mail provider, reverse proxy, HTTPS cookies, and backups needs staging checks.
+- This pass fixes the core security/data issues; a responsive visual/accessibility
+  pass and adding text reviews/live updates remain future product work.
+- Use staging verification and a backup-based rollback plan. The new rating
+  schema is additive; do not restore the old vulnerable code as a public rollback.

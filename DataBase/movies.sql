@@ -28,7 +28,7 @@ SET time_zone = "+00:00";
 --
 
 CREATE TABLE `movies` (
-  `mov_id` int(4) NOT NULL,
+  `mov_id` int(4) NOT NULL AUTO_INCREMENT PRIMARY KEY,
   `mov_name` varchar(100) NOT NULL,
   `description` varchar(800) NOT NULL,
   `actor` varchar(100) NOT NULL,
@@ -94,20 +94,20 @@ INSERT INTO `movies` (`mov_id`, `mov_name`, `description`, `actor`, `actress`, `
 (46, 'Master', 'An alcoholic professor is sent to a juvenile school, where he clashes with a gangster who uses the school children for criminal activities.', 'Joseph Vijay', 'Malavika Mohanan', '\r\nLokesh Kanagaraj', 'images/master.jpg', 2021, 'U/A', 177, 7.3, 'Action,Crime,Thriller', 'Tamil'),
 (47, 'Bigil', 'Rayappan a local don lives in Chennai city slum. He does lot of social welfare for the people in his area. Rayappan’s son Michael, a Football player along with his friends more.....', 'Joseph Vijay', 'Nayanthara', 'Atlee', 'images/bigil.jpg', 2019, 'U/A', 177, 6.7, 'Drama', 'Tamil'),
 (48, 'Sarkar', 'An NRI businessman learns his vote has been cast by someone else and decides to investigate the matter, eventually finding himself pitted against two corrupt politicians.\r\n', 'Joseph Vijay', 'Keerthy Suresh', 'A.R. Murugadoss', 'images/sarkar.jpg', 2018, 'U/A', 163, 6.7, 'Action,Drama', 'Tamil'),
-(49, 'F9 The Fast Saga', 'Dom and the crew must take on an international terrorist who turns out to be Dom and Mia's estranged brother.', 'Vin Diesel', 'Michelle Rodriguez\r\n', 'Justin Lin', 'images/F9.jpg', 2021, 'U/A', 143, 5.2, 'Action,Crime,Thriller', 'English'),
+(49, 'F9 The Fast Saga', 'Dom and the crew must take on an international terrorist who turns out to be Dom and Mia\'s estranged brother.', 'Vin Diesel', 'Michelle Rodriguez\r\n', 'Justin Lin', 'images/F9.jpg', 2021, 'U/A', 143, 5.2, 'Action,Crime,Thriller', 'English'),
 (50, 'After Ever Happy', 'A young woman falls for a guy with a dark secret and the two embark on a rocky relationship. Based on the novel by Anna Todd.', 'Hero Fiennes Tiffin', 'Josephine Langford', 'Jenny Gage', 'images/After_ever_happy.jpg', 2022, 'A', 119, 4.7, 'Romance,Drama', 'English'),
 (51, 'Titanic', 'A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.', 'Leonardo DiCaprio', 'Kate Winslet', 'James Cameron', 'images/titanic2.jpg', 1997, 'A', 194, 7.9, 'Romance,love,Drama', 'English'),
 (52, 'Thor Ragnarok', 'Imprisoned on the planet Sakaar, Thor must race against time to return to Asgard and stop Ragnarök, the destruction of his world, at the hands of the powerful and ruthless villain Hela.', 'Chris Hemsworth', 'Tessa Thompson', 'Taika Waititi', 'images/Thor.jpg', 2017, 'U/A', 130, 7.9, 'Action,Comedy,Adventre', 'English'),
 (53, 'Interstellar', 'A team of explorers travel through a wormhole in space in an attempt to ensure humanity\'s survival.', 'Matthew McConaughey', 'Anne Hathaway\r\n', 'Christopher Nolan', 'images/interstellar.jpg', 2014, 'U/A', 169, 8.6, 'Drama,Adventre,Sci-Fi', 'English'),
 (54, 'Hridayam', 'The emotional journey of Arun, his carefree bachelor days in engineering college, and how he matures through various phases of life.', 'Pranav Mohanlal', 'Kalyani Priyadarshan', '\r\nVineeth Sreenivasan', 'images/Hridayam.jpg', 2022, 'U/A', 172, 8.1, 'Drama,Romance,Musical', 'Malayalam'),
 (55, 'Cold Case', 'The film tells the riveting story of a complex murder case, parallelly investigated by a police officer and an investigative journalist in their own way and more........', 'Prithviraj Sukumaran\r\n', 'Aditi Balan,Athmeeya Rajan\r\n\r\n', 'Tanu Balak', 'images/coldcase.jpg', 2021, 'U/A', 139, 6, 'Horror,Thriller', 'Malayalam'),
-(56, 'Trance', 'A disheartened motivational speaker gets hired by a corporate to become a preacher until his live stint on television puts him and his service under the scanner.', 'Fahadh Faasil', 'Nazriya Nazim\r\n', '\r\nAnwar Rasheed', 'images/trance.jpg', 2020, 'U/A', 170, 7.3, 'Drama,Thriller', 'Malayalam'),
+(56, 'Trance', 'A disheartened motivational speaker gets hired by a corporate to become a preacher until his live stint on television puts him and his service under the scanner.', 'Fahadh Faasil', 'Nazriya Nazim\r\n', '\r\nAnwar Rasheed', 'images/poster-placeholder.svg', 2020, 'U/A', 170, 7.3, 'Drama,Thriller', 'Malayalam'),
 (57, '100 Days of Love', 'A man, who just got dumped, falls in love with another girl who he bullied in his childhood.\r\n', 'Dulquer Salmaan', 'Nithya Menen\r\n', 'Jenuse Mohamed', 'images/100days.jpg', 2015, 'U/A', 153, 6.6, 'Romance,Comedy', 'Malayalam'),
 (58, 'Kurup', 'Kurup is a criminal who is on the run from police after murdering someone for life insurance fraud.', 'Dulquer Salmaan\r\n', 'Sobhita Dhulipala\r\n', '\r\nSrinath Rajendran', 'images/kurup.jpg', 2021, 'U/A', 140, 7, 'Thriller,Crime,Biography', 'Malayalam'),
 (59, 'Kantara', 'When greed paves the way for betrayal, scheming and murder, a young tribal reluctantly dons the traditions of his ancestors to seek justice.', 'Rishab Shetty', 'Sapthami Gowda\r\n', 'Rishab Shetty', 'images/kantara.jpg', 2022, 'U/A', 148, 8.3, 'Action,Drama', 'Kannada'),
 (60, 'KGF 1', 'In the 1970s, a gangster goes undercover as a slave to assassinate the owner of a notorious gold mine.', 'Yash\r\n', 'Srinidhi Shetty\r\n', 'Prashanth Neel', 'images/kgf1.jpg', 2018, 'U/A', 156, 8.2, 'Action,Crime,Drama', 'Kannada'),
 (61, 'Bahubali 2', 'When Shiva, the son of Bahubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom.', 'Prabhas', 'Anushka Shetty,Tamannah', 'SS Rajamouli', 'images/bahu2.jpg', 2017, 'U/A', 167, 8.2, 'Action,Drama', 'Telugu'),
-(62, 'Bahubali', 'In ancient India, an adventurous and daring man becomes involved in a decades-old feud between two warring peoples.', 'Prabhas', 'Anushka Shetty,Tamannah', 'SS Rajamouli', 'images/bahu1.jpg', 2015, 'U/A', 159, 8, 'Action,Drama', 'Telugu');
+(62, 'Bahubali', 'In ancient India, an adventurous and daring man becomes involved in a decades-old feud between two warring peoples.', 'Prabhas', 'Anushka Shetty,Tamannah', 'SS Rajamouli', 'images/bahu1.jpg', 2015, 'U/A', 159, 8, 'Action,Drama', 'Telugu'),
 (63, 'Salaar', 'In a dystopian city, two childhood friends end up on opposite sides of a conflict. One rises to reclaim his throne with blood and power.', 'Prabhas,Prithviraj Sukumaran', 'Shruti Haasan', 'Prashanth Neel', 'images/salaar.jpg', 2023, 'U/A', 174, 7.0, 'Action,Thriller', 'Telugu'),
 (64, 'Kalki 2898 AD', 'A dystopian future blends with Indian mythology as a mysterious warrior rises to fight against a powerful empire.', 'Prabhas,Amitabh Bachchan,Kamal Haasan', 'Deepika Padukone', 'Nag Ashwin', 'images/kalki.jpeg', 2024, 'U/A', 180, 8.2, 'Sci-Fi,Action,Adventure', 'Telugu'),
 (65, 'Stree 2', 'A headless spirit terrorizes Chanderi by abducting men, leading a group of friends to uncover the secret and end her curse.', 'Rajkummar Rao,Pankaj Tripathi', 'Shraddha Kapoor', 'Amar Kaushik', 'images/stree2.jpg', 2024, 'U/A', 135, 7.5, 'Comedy,Horror', 'Hindi'),
@@ -126,7 +126,7 @@ INSERT INTO `movies` (`mov_id`, `mov_name`, `description`, `actor`, `actress`, `
 (78, 'Mission: Impossible – Dead Reckoning Part Two', 'Ethan Hunt faces his most dangerous mission yet as a global threat challenges everything he stands for.', 'Tom Cruise,Simon Pegg,Ving Rhames', 'Rebecca Ferguson,Vanessa Kirby', 'Christopher McQuarrie', 'images/MI2.png', 2025, 'U/A', 165, 8.1, 'Action,Thriller,Adventure', 'English'),
 (79, 'Final Destination 6', 'A new group of individuals narrowly escape a catastrophic event, only to be hunted by death itself in creative ways.', 'TBA', 'TBA', 'Zach Lipovsky,Adam B. Stein', 'images/finaldestination.png', 2025, 'A', 105, 6.9, 'Horror,Thriller', 'English'),
 (80, 'Kesari Chapter 2', 'Following the heroic Battle of Saragarhi, a new conflict emerges that puts Sikh bravery and valor to the test.', 'Akshay Kumar', 'Parineeti Chopra', 'Anurag Singh', 'images/kesari2.png', 2025, 'U/A', 148, 7.6, 'Action,Drama,History', 'Hindi'),
-(81, 'Chaava', 'The historical story of Chhatrapati Sambhaji Maharaj and his fierce resistance against the Mughal empire.', 'Vicky Kaushal', 'Rashmika Mandanna', 'Laxman Utekar', 'images/chaava.jpg', 2024, 'U/A', 155, 7.9, 'Historical,Drama,Action', 'Hindi'),
+(81, 'Chaava', 'The historical story of Chhatrapati Sambhaji Maharaj and his fierce resistance against the Mughal empire.', 'Vicky Kaushal', 'Rashmika Mandanna', 'Laxman Utekar', 'images/chaava.jpg', 2024, 'U/A', 155, 7.9, 'Historical,Drama,Action', 'Hindi');
 
 
 --
@@ -136,18 +136,6 @@ INSERT INTO `movies` (`mov_id`, `mov_name`, `description`, `actor`, `actress`, `
 --
 -- Indexes for table `movies`
 --
-ALTER TABLE `movies`
-  ADD PRIMARY KEY (`mov_id`);
-
---
--- AUTO_INCREMENT for dumped tables
---
-
---
--- AUTO_INCREMENT for table `movies`
---
-ALTER TABLE `movies`
-  MODIFY `mov_id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=63;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

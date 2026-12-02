@@ -1,0 +1,56 @@
+<?php
+// MCU theatrical films in release order, grouped by Marvel Studios' phases.
+return [
+    1 => [
+        ['Iron Man', 2008, 'Captured during a weapons demonstration, engineer Tony Stark builds an armored suit to escape and confronts the company that profited from his work.'],
+        ['The Incredible Hulk', 2008, 'Fugitive scientist Bruce Banner searches for a cure while a military officer pursues him and a rival develops powers of his own.'],
+        ['Iron Man 2', 2010, 'With his armor technology under pressure from the government and his health in decline, Tony Stark faces an engineer with a vendetta against his family.'],
+        ['Thor', 2011, 'Exiled to Earth by Odin, the headstrong prince of Asgard must earn back his power while Loki schemes to take the throne.'],
+        ['Captain America: The First Avenger', 2011, 'During World War II, Steve Rogers volunteers for an experiment and leads the fight against Hydra and the Red Skull.'],
+        ['The Avengers', 2012, 'Nick Fury assembles Earth\'s heroes after Loki steals a powerful artifact and opens the way for an alien invasion.'],
+    ],
+    2 => [
+        ['Iron Man 3', 2013, 'After a series of attacks destroys his home, Tony Stark investigates the Mandarin with much of his armor out of reach.'],
+        ['Thor: The Dark World', 2013, 'When Jane Foster encounters an ancient force, Thor must seek Loki\'s help to stop the Dark Elves from using it.'],
+        ['Captain America: The Winter Soldier', 2014, 'Steve Rogers and Natasha Romanoff go on the run after uncovering a conspiracy inside S.H.I.E.L.D. and encountering a mysterious assassin.'],
+        ['Guardians of the Galaxy', 2014, 'Peter Quill steals an orb and joins a band of outlaws to keep it away from a warlord bent on destroying a planet.'],
+        ['Avengers: Age of Ultron', 2015, 'Tony Stark and Bruce Banner create an artificial intelligence that turns on humanity and forces the Avengers to confront the consequences.'],
+        ['Ant-Man', 2015, 'Scott Lang learns to use Hank Pym\'s shrinking suit and plans a heist to keep the technology away from a rival.'],
+    ],
+    3 => [
+        ['Captain America: Civil War', 2016, 'New oversight rules divide the Avengers as Steve Rogers tries to protect Bucky Barnes from a widening manhunt.'],
+        ['Doctor Strange', 2016, 'A surgeon searching for a cure for his injured hands discovers sorcery and becomes caught in a fight over Earth\'s defenses.'],
+        ['Guardians of the Galaxy Vol. 2', 2017, 'The Guardians meet Peter Quill\'s estranged father and uncover the real purpose behind his search for a family.'],
+        ['Spider-Man: Homecoming', 2017, 'Peter Parker juggles high school and superhero work while tracking an arms dealer who salvages alien technology.'],
+        ['Thor: Ragnarok', 2017, 'Stranded on Sakaar, Thor reunites with the Hulk and looks for a way home before Hela takes control of Asgard.'],
+        ['Black Panther', 2018, 'T\'Challa returns to rule Wakanda and faces a challenger whose claim forces the country to confront its history of isolation.'],
+        ['Avengers: Infinity War', 2018, 'Heroes across Earth and beyond try to stop Thanos from collecting the six Infinity Stones.'],
+        ['Ant-Man and the Wasp', 2018, 'Scott Lang and Hope van Dyne attempt a rescue in the Quantum Realm while a woman called Ghost pursues the same technology.'],
+        ['Captain Marvel', 2019, 'A soldier trained by the Kree lands on Earth in the 1990s, where she and Nick Fury uncover clues to the life she has forgotten.'],
+        ['Avengers: Endgame', 2019, 'The surviving Avengers attempt a new plan to undo the damage Thanos inflicted across the universe.'],
+        ['Spider-Man: Far From Home', 2019, 'A school trip to Europe is interrupted when Peter Parker is recruited to fight elemental creatures alongside a newcomer called Mysterio.'],
+    ],
+    4 => [
+        ['Black Widow', 2021, 'Natasha Romanoff reunites with her former family and confronts the program that trained her as an assassin.'],
+        ['Shang-Chi and the Legend of the Ten Rings', 2021, 'Shang-Chi returns to his family when his father, the leader of the Ten Rings, sets out to open a hidden gate.'],
+        ['Eternals', 2021, 'A group of immortals reunites after centuries apart as the return of the Deviants forces them to question their mission on Earth.'],
+        ['Spider-Man: No Way Home', 2021, 'When a spell meant to restore Peter Parker\'s anonymity goes wrong, visitors from other universes arrive in his world.'],
+        ['Doctor Strange in the Multiverse of Madness', 2022, 'Doctor Strange tries to protect America Chavez, a teenager who can travel between universes, from a threat pursuing them across realities.'],
+        ['Thor: Love and Thunder', 2022, 'Thor reunites with Jane Foster, who now wields Mjolnir, to stop Gorr from killing the gods.'],
+        ['Black Panther: Wakanda Forever', 2022, 'Wakanda mourns T\'Challa and faces a confrontation with Namor and the underwater kingdom of Talokan.'],
+    ],
+    5 => [
+        ['Ant-Man and the Wasp: Quantumania', 2023, 'Scott Lang and his family become trapped in the Quantum Realm, where they encounter a civilization living under Kang\'s rule.'],
+        ['Guardians of the Galaxy Vol. 3', 2023, 'The Guardians race to save Rocket and uncover the experiments that made him who he is.'],
+        ['The Marvels', 2023, 'Carol Danvers, Monica Rambeau and Kamala Khan begin switching places whenever they use their powers and must learn to fight together.'],
+        ['Deadpool & Wolverine', 2024, 'Deadpool recruits a variant of Wolverine after the Time Variance Authority threatens the survival of his timeline.'],
+        ['Captain America: Brave New World', 2025, 'Sam Wilson investigates an international conspiracy after a diplomatic meeting with President Ross turns violent.'],
+        ['Thunderbolts*', 2025, 'A team of operatives is forced to work together after discovering their mission was designed to eliminate them.'],
+    ],
+    6 => [
+        ['The Fantastic Four: First Steps', 2025, 'In a retro-futuristic world, the Fantastic Four try to protect Earth from Galactus and the Silver Surfer.'],
+        ['Spider-Man: Brand New Day', 2026, 'Peter Parker begins a new chapter after the world forgets his identity.'],
+        ['Avengers: Doomsday', 2026, 'Doctor Doom brings the Avengers into a conflict that spans teams and worlds.'],
+        ['Avengers: Secret Wars', 2027, 'A planned Avengers film in the Multiverse Saga.'],
+    ],
+];

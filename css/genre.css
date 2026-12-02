@@ -269,6 +269,178 @@ video {
     display: none;
 }
 
+.catalog {
+    --panel: #1b1525;
+    --border: #51405f;
+    --muted: #c9b9d4;
+    --accent: #e5a8ff;
+    width: min(100% - 32px, 1216px);
+    margin: 0 auto;
+    padding: 100px 0 48px;
+    color: #f8f3fc;
+    font: 16px/1.5 system-ui, sans-serif;
+    overflow-wrap: anywhere;
+}
+
+.catalog-heading {
+    display: flex;
+    align-items: flex-end;
+    min-height: clamp(124px, 22vw, 224px);
+    padding: clamp(20px, 4vw, 40px);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: linear-gradient(90deg, #171022 6%, #171022e6 30%, #23132e40),
+        url('../images/Batman2022.jpg') right 36% / cover no-repeat, #21162c;
+}
+
+.catalog-heading h1 {
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 750;
+    line-height: 1.05;
+}
+
+.catalog-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 144px), 1fr));
+    align-items: end;
+    gap: 12px;
+    margin: 16px 0;
+    padding: clamp(14px, 2.5vw, 22px);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--panel);
+}
+
+.catalog-filters label {
+    min-width: 0;
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.catalog-filters :is(input, select, button) {
+    min-height: 44px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.catalog-filters :is(input, select) {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 8px 10px;
+    background: #120e1b;
+    color: #f8f3fc;
+    color-scheme: dark;
+}
+
+.catalog-filters input::placeholder {
+    color: #ab9ab9;
+}
+
+.catalog-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+}
+
+.catalog-actions button {
+    padding: 8px 13px;
+    background: var(--accent);
+    color: #24122e;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.catalog-actions button:hover {
+    background: #f0cbff;
+}
+
+.catalog-actions a,
+.catalog-empty a {
+    color: #f3d6ff;
+    text-decoration: underline;
+}
+
+.catalog-chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.catalog-chips li {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.catalog-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    min-height: 38px;
+    padding: 6px 13px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--panel);
+    color: #f8f3fc;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.catalog-chip:hover,
+.catalog-chip.is-active {
+    border-color: var(--accent);
+    background: #38234a;
+    color: #fff;
+    text-decoration: none;
+}
+
+.catalog :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.catalog-results {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.catalog-results h2#results-heading {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.catalog .card-container {
+    width: 100%;
+    padding-left: 0;
+}
+
+.catalog-empty {
+    margin-top: 16px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--panel);
+}
+
+@media (max-width: 620px) {
+    .catalog-search {
+        grid-column: 1 / -1;
+    }
+}
+
 .card{
     position: relative;
     min-width: 250px;

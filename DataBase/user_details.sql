@@ -28,7 +28,7 @@ SET time_zone = "+00:00";
 --
 
 CREATE TABLE `user_details` (
-  `user_id` int(4) NOT NULL,
+  `user_id` int(4) NOT NULL AUTO_INCREMENT PRIMARY KEY,
   `name` varchar(150) NOT NULL,
   `email` varchar(250) NOT NULL,
   `password` varchar(255) NOT NULL,
@@ -39,10 +39,7 @@ CREATE TABLE `user_details` (
 -- Dumping data for table `user_details`
 --
 
-INSERT INTO `user_details` (`user_id`, `name`, `email`, `password`, `phone`) VALUES
-(1, 'Haran', 'haran2003@gmail.com', '$2y$10$fox.2Txs3p.v29Lt5xI0C.GJNrIR43H.c8GgRaETRTLoJpzKpcHb6', '6825452135'),
-(2, 'baa', 'ba212jjdb@ccer', '$2y$10$73YljwGltyvC/5hbDPMTOueApQhWo8VhSOHQ9Q4Yw/iWHf0MSz49y', ''),
-(3, 'ravi', 'crkfnckn@knnwkn', '$2y$10$FxRXbtERat4bMqLDkEKMuubaqP0j7ivG8OCh4QVU6o0RShc6a47aq', '7894561232');
+-- Account seed data removed. Create accounts locally.
 
 --
 -- Indexes for dumped tables
@@ -51,18 +48,6 @@ INSERT INTO `user_details` (`user_id`, `name`, `email`, `password`, `phone`) VAL
 --
 -- Indexes for table `user_details`
 --
-ALTER TABLE `user_details`
-  ADD PRIMARY KEY (`user_id`);
-
---
--- AUTO_INCREMENT for dumped tables
---
-
---
--- AUTO_INCREMENT for table `user_details`
---
-ALTER TABLE `user_details`
-  MODIFY `user_id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

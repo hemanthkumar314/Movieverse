@@ -1,239 +1,164 @@
 <?php
-    
-    session_start();
-    include '_dbmovconnect.php';
+require_once __DIR__ . '/includes/layout.php';
+require_once __DIR__ . '/includes/cards.php';
+require_login();
+$search = mb_substr(trim(input('q', $_GET)), 0, 150);
+$language = input('language', $_GET);
+$genre = input('genre', $_GET);
+$year = input('year', $_GET);
+$sort = input('sort', $_GET);
+$minScore = input('min_score', $_GET);
+$scores = ['6' => '6+', '7' => '7+', '8' => '8+', '9' => '9+'];
+$minScore = isset($scores[$minScore]) ? $minScore : '';
+$sorts = [
+    'newest' => ['Newest first', 'year DESC, mov_id DESC'],
+    'imdb' => ['Highest IMDb score', 'imdb DESC, mov_id DESC'],
+    'title' => ['Title A–Z', 'mov_name ASC, mov_id ASC'],
+    'boxoffice' => ['Highest worldwide gross', 'worldwide_gross_usd DESC, year DESC, mov_id DESC'],
+];
+$sort = isset($sorts[$sort]) ? $sort : 'newest';
+
+$languages = [];
+$genres = [];
+$years = [];
+foreach (sql('SELECT DISTINCT language, genre, year FROM movies')->get_result() as $movie) {
+    $years[$movie['year']] = (string) $movie['year'];
+    if ($movie['language'] !== '') {
+        $languages[$movie['language']] = $movie['language'];
+    }
+    foreach (preg_split('~[,/]~', $movie['genre']) as $label) {
+        $label = trim($label);
+        if ($label !== '') {
+            $genres[mb_strtolower($label)] = $label;
+        }
+    }
+}
+natcasesort($languages);
+natcasesort($genres);
+krsort($years, SORT_NUMERIC);
+$language = $languages[$language] ?? '';
+$genre = $genres[mb_strtolower($genre)] ?? '';
+$year = $years[$year] ?? '';
+
+$conditions = [];
+$parameters = [];
+if ($search !== '') {
+    $term = '%' . strtr($search, ['!' => '!!', '%' => '!%', '_' => '!_']) . '%';
+    $conditions[] = "(mov_name LIKE ? ESCAPE '!' OR actor LIKE ? ESCAPE '!' OR actress LIKE ? ESCAPE '!' OR director LIKE ? ESCAPE '!')";
+    array_push($parameters, $term, $term, $term, $term);
+}
+if ($language !== '') {
+    $conditions[] = 'language = ?';
+    $parameters[] = $language;
+}
+if ($genre !== '') {
+    $conditions[] = 'genre REGEXP ?';
+    $parameters[] = '(^|[,/])[[:space:]]*' . preg_quote($genre) . '[[:space:]]*([,/]|$)';
+}
+if ($minScore !== '') {
+    $conditions[] = 'imdb >= ?';
+    $parameters[] = $minScore;
+}
+if ($year !== '') {
+    $conditions[] = 'year = ?';
+    $parameters[] = $year;
+}
+$where = $conditions ? ' WHERE ' . implode(' AND ', $conditions) : '';
+$result = movie_rows_with_posters(sql('SELECT movies.*, movie_catalog_sources.worldwide_gross_usd FROM movies
+    LEFT JOIN movie_catalog_sources USING (mov_id)' . $where . ' ORDER BY ' . $sorts[$sort][1],
+    str_repeat('s', count($parameters)), $parameters)->get_result());
+
+$filters = array_filter(['q' => $search, 'genre' => $genre, 'language' => $language, 'year' => $year,
+    'min_score' => $minScore, 'sort' => $sort === 'newest' ? '' : $sort], fn($value) => $value !== '');
+$filterLabels = ['q' => 'Search', 'genre' => 'Genre', 'language' => 'Language', 'year' => 'Year', 'min_score' => 'IMDb', 'sort' => 'Sort'];
+$filterValues = ['q' => $search, 'genre' => $genre, 'language' => $language, 'year' => $year,
+    'min_score' => $scores[$minScore] ?? '', 'sort' => $sorts[$sort][0]];
+$quickGenres = ['action', 'comedy', 'drama', 'romance', 'thriller'];
+page_start('Browse movies', 'browse', true);
 ?>
-
-<!DOCTYPE html>
-<html lang="en"> 
-<head>
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-  <title>Display</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" href=
-"https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
-    <script src=
-"https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js">
-    </script>
-    <script src=
-"https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js">
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-
-  
-  <script defer src="https://use.fontawesome.com/releases/v5.1.0/js/all.js" integrity="sha384-3LK/3kTpDE/Pkp8gTNp2gR/2gOiwQ6QaO7Td0zV76UFJVhqLl4Vl3KL1We6q6wR9" crossorigin="anonymous"></script>
- 
-  
-  <script defer src="https://use.fontawesome.com/releases/v5.1.0/js/all.js" integrity="sha384-3LK/3kTpDE/Pkp8gTNp2gR/2gOiwQ6QaO7Td0zV76UFJVhqLl4Vl3KL1We6q6wR9" crossorigin="anonymous"></script>
- 
-  <link rel="stylesheet" href="css/genre.css">
-
-</head>
-<body>
-  
-            <!-- HEADER -->
-                <nav class="navbar">
-                    <a class="fon" href="#"><h3>MovieVerse</h3></a>
-                
-                    <div class="right-container">
-                    <button class="btn btn-light home" style="background-image: linear-gradient(to right, #CC00CC , #660066);"><i class="fa-solid fa-house icon "></i><a href="welcome.php">Home</a></button> 
-                    </div>
-
-                    <div class="dropdown">
-                        <a href="#" class="login-link dropdown-toggle acc"
-                            data-toggle="dropdown" href="#">
-                            Account</i><span ></span></a>
-                        <ul class="dropdown-menu tyu">
-                            <!-- <li><a href="#" class="acc1">Account</a></li> -->
-                            <li>
-                                
-                                <?php
-                                ?>
-                                <form action="account.php" method="POST">
-                                    <input type="submit" name="acc" class="btn btn-dark sub-btn" value="Account">
-                                </form>
-                            </li>
-
-                            <li>
-                                <form action="logout.php" method="POST">
-                                <input type="submit" name="logout" class="btn btn-dark sub-btn" value="Logout">
-                                </form>
-                            </li>
-                            
-                        </ul>
-                    </div>
-                </nav>
-                <!-- END OF HEADER -->
-
-                <!-- MAIN CONTAINER -->
-                <h1 class="title" style="padding-top:7%;">Results ..</h1>
-                <div class="card-container">
-                        <?php
-                            if(isset($_SESSION['search']))
-                            {
-                            if($_SESSION['username'])
-                            {
-                                $name=$_SESSION['search'];
-                                $sql = "SELECT * FROM  movies where (mov_name like '%$name%') or (actor like '%$name%') or 
-                                (actress like '%$name%') or (director like '%$name%') ORDER BY year";
-                                $result=mysqli_query($con,$sql);
-                            
-                            if($_SESSION['type']=='Admin')
-                            {
-                                while($row=mysqli_fetch_assoc($result))
-                                {
-
-                            echo '              
-                            
-                                <div class="card floatcard"  >
-                                    <a href="#"><img src="'.$row['image'].'" class="card-img" alt=""></a>
-                                    <div class="card-body">
-                                        <h2 class="name"style="margin-left: 10px;">'.$row['mov_name'].'</h2>
-                                        <h5 class="year" style="margin-left:7px;">'. $row["year"]. '</h5>
-                                        <h5 class="imdb">'. $row["imdb"]. '</h5>
-                                        <h5 class="rate">'. $row["rating"]. '</h5>
-                                        <h5 class="dur">'. $row["duration"]. 'min</h5>
-                                        <h6 class="des" style="margin-left: 10px;">'.$row['description'].'</h6>
-                                        <h6 class="actor" style="margin-left: 10px;">Cast : '.$row["actor"].','.$row["actress"].'</h6>
-                                        <h6  class="director" style="margin-left: 10px;">Director:'.$row["director"].'</h6>
-                                        <form action="edit.php" method="POST">
-                                <select name="mov-value" id="select-val"  style="position: relative; color:black; display:none;" required>
-                                <option  class="form-style">'.$row['mov_id'].'</option>
-                                </select>
-                                    <input type="submit"  class="btn btn-dark" style="margin-bottom: 2%; left:3.5%; top:10px;position: relative; background-color:black" value="Edit">
-                                </form>
-                                    </div>
-                                </div>
-                        
-                            ';
-
-                            }
-
-                            }
-                            
-                            else{
-                                while($row=mysqli_fetch_assoc($result))
-                                {
-                                    echo '
-                                    
-                                        <div class="card floatcard"  >
-                                            <a href="#"><img src="'.$row['image'].'" class="card-img" alt=""></a>
-                                            <div class="card-body">
-                                                <h2 class="name" style="margin-left: 10px;">'.$row['mov_name'].'</h2>
-                                                <h5 class="year" style="margin-left:7px;">'. $row["year"]. '</h5>
-                                                <h5 class="imdb">'. $row["imdb"]. '</h5>
-                                                <h5 class="rate">'. $row["rating"]. '</h5>
-                                                <h5 class="dur">'. $row["duration"]. '</h5>
-                                                <h6 class="actor" style="margin-left: 10px;">Cast : '.$row["actor"].','.$row["actress"].'</h6>
-                                                <h6 class="des" style="margin-left: 10px;">'.$row['description'].'</h6>
-                                                <h6 class="actor" style="margin-left: 10px;">Cast : '.$row["actor"].','.$row["actress"].'</h6>
-                                                <h6  class="director" style="margin-left: 10px;">Director:'.$row["director"].'</h6>
-                                                <form action="rate.php" method="POST">
-                                                    <select name="mov-value" id="select-val"  style="position: relative; color:black; display:none;" required>
-                                                    <option  class="form-style">'.$row['mov_id'].'</option>
-                                                    </select>
-                                                    <input type="submit"  class="btn btn-dark" name="rate_id" style=" background-color:black" value="Rate">
-                                                </form>
-                                            </div>
-                                        </div>
-                                   
-                                    ';
-                            }
-                        }
-                            }
-                            unset($_SESSION['search']);
-
-                            
-                    }
-                    
-                    if(isset($_SESSION['lang-value']))
-                    {
-                        if($_SESSION['username'])
-                            {
-                                $name=$_SESSION['lang-value'];
-                                $sql = "SELECT * FROM  movies where language='$name' ORDER BY year";
-                                $result=mysqli_query($con,$sql);
-                            
-                            if($_SESSION['type']=='Admin')
-                            {
-                                while($row=mysqli_fetch_assoc($result))
-                                {
-
-                            echo '              
-                            
-                                <div class="card floatcard"  >
-                                    <a href="#"><img src="'.$row['image'].'" class="card-img" alt=""></a>
-                                    <div class="card-body">
-                                        <h2 class="name"style="margin-left: 10px;">'.$row['mov_name'].'</h2>
-                                        <h5 class="year" style="margin-left:7px;">'. $row["year"]. '</h5>
-                                        <h5 class="imdb">'. $row["imdb"]. '</h5>
-                                        <h5 class="rate">'. $row["rating"]. '</h5>
-                                        <h5 class="dur">'. $row["duration"]. 'min</h5>
-                                        <h6 class="actor" style="margin-left: 10px;">Cast : '.$row["actor"].','.$row["actress"].'</h6>
-                                        <h6 class="des" style="margin-left: 10px;">'.$row['description'].'</h6>
-                                        <h6 class="actor" style="margin-left: 10px;">Cast : '.$row["actor"].','.$row["actress"].'</h6>
-                                        <h6  class="director" style="margin-left: 10px;">Director:'.$row["director"].'</h6>
-                                        <form action="edit.php" method="POST">
-                                <select name="mov-value" id="select-val"  style="position: relative; color:black; display:none;" required>
-                                <option  class="form-style">'.$row['mov_id'].'</option>
-                                </select>
-                                    <input type="submit"  class="btn btn-dark" style="margin-bottom: 2%; left:3.5%; top:10px; position: relative; background-color:black" value="Edit">
-                                </form>
-                                    </div>
-                                </div>
-                        
-                            ';
-
-                            }
-
-                            }
-                            
-                            else{
-                                while($row=mysqli_fetch_assoc($result))
-                                {
-                                    echo '
-                                    <
-                                        <div class="card floatcard"  >
-                                            <a href="#"><img src="'.$row['image'].'" class="card-img" alt=""></a>
-                                            <div class="card-body">
-                                                <h2 class="name" style="margin-left: 10px;">'.$row['mov_name'].'</h2>
-                                                <h5 class="year" style="margin-left:7px;">'. $row["year"]. '</h5>
-                                                <h5 class="imdb">'. $row["imdb"]. '</h5>
-                                                <h5 class="rate">'. $row["rating"]. '</h5>
-                                                <h5 class="dur">'. $row["duration"]. '</h5>
-                                                <h6 class="actor" style="margin-left: 10px;">Cast : '.$row["actor"].','.$row["actress"].'</h6>
-                                                <h6 class="des" style="margin-left: 10px;">'.$row['description'].'</h6>
-                                                <h6 class="actor" style="margin-left: 10px;">Cast : '.$row["actor"].','.$row["actress"].'</h6>
-                                                <h6  class="director" style="margin-left: 10px;">Director:'.$row["director"].'</h6>
-                                                <form action="rate.php" method="POST">
-                                                    <select name="mov-value" id="select-val"  style="position: relative; color:black; display:none;" required>
-                                                    <option  class="form-style">'.$row['mov_id'].'</option>
-                                                    </select>
-                                                    <input type="submit"  class="btn btn-dark" name="rate_id" style=" background-color:black" value="Rate">
-                                                </form>
-                                            </div>
-                                        </div>
-                                   
-                                    ';
-                            }
-                        }
-                            }
-                            unset($_SESSION['lang-value']);
-                    }
-                            
-                            
-
-                        ?> 
-                </div>
-                           
-
-</body>
-</html>
-
-
+<main id="main" class="site-shell page-stack">
+<header class="catalog-head">
+    <h1>Browse movies</h1>
+</header>
+<form class="surface catalog-filters" action="display.php" method="get" aria-label="Movie filters">
+    <label class="field catalog-search">Search
+        <input type="search" name="q" maxlength="150" value="<?= h($search) ?>" placeholder="Title, cast, or director">
+    </label>
+    <label class="field">Language
+        <select name="language">
+            <option value="">All languages</option>
+            <?php foreach ($languages as $label): ?>
+                <option value="<?= h($label) ?>"<?= $language === $label ? ' selected' : '' ?>><?= h($label) ?></option>
+            <?php endforeach; ?>
+        </select>
+    </label>
+    <label class="field">Genre
+        <select name="genre">
+            <option value="">All genres</option>
+            <?php foreach ($genres as $label): ?>
+                <option value="<?= h($label) ?>"<?= $genre === $label ? ' selected' : '' ?>><?= h($label) ?></option>
+            <?php endforeach; ?>
+        </select>
+    </label>
+    <label class="field">Release year
+        <select name="year">
+            <option value="">All years</option>
+            <?php foreach ($years as $label): ?>
+                <option value="<?= h($label) ?>"<?= $year === $label ? ' selected' : '' ?>><?= h($label) ?></option>
+            <?php endforeach; ?>
+        </select>
+    </label>
+    <label class="field">Minimum IMDb
+        <select name="min_score">
+            <option value="">Any score</option>
+            <?php foreach ($scores as $key => $label): ?>
+                <option value="<?= h($key) ?>"<?= $minScore === (string) $key ? ' selected' : '' ?>><?= h($label) ?></option>
+            <?php endforeach; ?>
+        </select>
+    </label>
+    <label class="field">Sort by
+        <select name="sort">
+            <?php foreach ($sorts as $key => [$label]): ?>
+                <option value="<?= h($key) ?>"<?= $sort === $key ? ' selected' : '' ?>><?= h($label) ?></option>
+            <?php endforeach; ?>
+        </select>
+    </label>
+    <div class="actions">
+        <button class="button" type="submit">Apply filters</button>
+        <?php if ($filters): ?><a class="text-link" href="display.php">Clear all</a><?php endif; ?>
+    </div>
+</form>
+<nav class="chips" aria-label="Quick genre filters">
+    <?php foreach ($quickGenres as $key): ?>
+        <?php if (!isset($genres[$key])) { continue; } ?>
+        <?php
+        $label = $genres[$key];
+        $selected = $genre === $label;
+        $next = $selected ? array_diff_key($filters, ['genre' => true]) : array_replace($filters, ['genre' => $label]);
+        ?>
+        <a class="chip<?= $selected ? ' chip-active' : '' ?>" href="<?= h('display.php?' . http_build_query($next)) ?>"
+            <?= $selected ? 'aria-current="true" aria-label="Remove ' . h($label) . ' genre filter"' : '' ?>><?= h($label) ?></a>
+    <?php endforeach; ?>
+</nav>
+<section aria-labelledby="results-heading"><div class="filter-summary">
+    <h2 id="results-heading"><?= count($result) ?> <?= count($result) === 1 ? 'movie' : 'movies' ?></h2>
+    <?php if ($filters): ?>
+        <ul class="chips" aria-label="Applied filters">
+            <?php foreach ($filters as $key => $value): ?>
+                <?php $remaining = array_diff_key($filters, [$key => true]); ?>
+                <li><a class="chip chip-active" href="<?= h('display.php?' . http_build_query($remaining)) ?>"
+                    aria-label="Remove <?= h($filterLabels[$key]) ?> filter <?= h($filterValues[$key]) ?>">
+                    <?= h($filterLabels[$key]) ?>: <?= h($filterValues[$key]) ?> <span aria-hidden="true">×</span>
+                </a></li>
+            <?php endforeach; ?>
+        </ul>
+    <?php endif; ?>
+    </div>
+<?php if (!$result): ?>
+        <p class="empty-state">No movies match these filters. <a href="display.php">Clear filters</a></p>
+    <?php else: ?>
+        <?php render_movie_cards($result); ?>
+    <?php endif; ?>
+</section>
+</main>
+<?php page_end(); ?>

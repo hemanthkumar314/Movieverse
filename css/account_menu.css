@@ -1,0 +1,92 @@
+.account-menu {
+  position: relative;
+  flex: none;
+  margin-inline-start: clamp(6px, 1.5vw, 20px);
+  color: #f8f3fc;
+  font: 600 14px/1.4 system-ui, sans-serif;
+}
+
+.account-menu summary,
+.nav-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid #5a476c;
+  border-radius: 8px;
+  background: #211a2b;
+  color: #f8f3fc;
+  cursor: pointer;
+  list-style: none;
+  text-decoration: none;
+}
+
+.account-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.account-menu summary::after {
+  width: 7px;
+  height: 7px;
+  margin-top: -4px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.account-menu[open] summary::after {
+  margin-top: 4px;
+  transform: rotate(225deg);
+}
+
+.account-menu-panel {
+  position: absolute;
+  z-index: 10;
+  inset: calc(100% + 8px) 0 auto auto;
+  width: min(208px, calc(100vw - 32px));
+  padding: 6px;
+  border: 1px solid #5a476c;
+  border-radius: 12px;
+  background: #1b1525;
+  box-shadow: 0 14px 34px #0008;
+}
+
+.account-menu-panel form {
+  margin: 4px 0 0;
+  padding-top: 4px;
+  border-top: 1px solid #40324d;
+}
+
+.account-menu-panel a,
+.account-menu-panel button {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.account-menu-panel :is(a, button):hover,
+.account-menu-panel a[aria-current="page"],
+.account-menu summary:hover,
+.nav-home:hover {
+  background: #392947;
+  color: #fff;
+  text-decoration: none;
+}
+
+.account-menu :focus-visible,
+.nav-home:focus-visible {
+  outline: 2px solid #e5a8ff;
+  outline-offset: 2px;
+}

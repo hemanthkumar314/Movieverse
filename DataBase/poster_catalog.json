@@ -1,0 +1,974 @@
+[
+  {
+    "title": "Iron Man",
+    "year": 2008,
+    "image": "images/poster-62dc0e22ed1ce253.webp",
+    "source": "https://www.boxofficemojo.com/title/tt0371746/"
+  },
+  {
+    "title": "The Incredible Hulk",
+    "year": 2008,
+    "image": "images/poster-eeb4420128efa07c.webp",
+    "source": "https://www.boxofficemojo.com/title/tt0800080/"
+  },
+  {
+    "title": "Iron Man 2",
+    "year": 2010,
+    "image": "images/poster-6044e65cc360d5dd.webp",
+    "source": "https://www.boxofficemojo.com/title/tt1228705/"
+  },
+  {
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "image": "images/poster-f1f2df9f3ff20a00.webp",
+    "source": "https://www.boxofficemojo.com/title/tt0458339/"
+  },
+  {
+    "title": "Thor",
+    "year": 2011,
+    "image": "images/poster-0710432a8d375e82.webp",
+    "source": "https://www.boxofficemojo.com/title/tt0800369/"
+  },
+  {
+    "title": "The Avengers",
+    "year": 2012,
+    "image": "images/poster-bbcc14b00513bbc1.webp",
+    "source": "https://www.boxofficemojo.com/title/tt0848228/"
+  },
+  {
+    "title": "Iron Man 3",
+    "year": 2013,
+    "image": "images/poster-3101fe4bd8d9c908.webp",
+    "source": "https://www.boxofficemojo.com/title/tt1300854/"
+  },
+  {
+    "title": "Thor: The Dark World",
+    "year": 2013,
+    "image": "images/poster-7802b2ba66b4042f.webp",
+    "source": "https://www.boxofficemojo.com/title/tt1981115/"
+  },
+  {
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "image": "images/poster-dc2bab03f8179f28.webp",
+    "source": "https://www.boxofficemojo.com/title/tt1843866/"
+  },
+  {
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "image": "images/poster-e1df5db133ec7304.webp",
+    "source": "https://www.boxofficemojo.com/title/tt2015381/"
+  },
+  {
+    "title": "Ant-Man",
+    "year": 2015,
+    "image": "images/poster-5ea8dcc1a87fc629.webp",
+    "source": "https://www.boxofficemojo.com/title/tt0478970/"
+  },
+  {
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "image": "images/poster-a6de64fcd9bce347.webp",
+    "source": "https://www.boxofficemojo.com/title/tt2395427/"
+  },
+  {
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "image": "images/poster-e1eff77af9a0f2b7.webp",
+    "source": "https://www.boxofficemojo.com/title/tt3498820/"
+  },
+  {
+    "title": "Doctor Strange",
+    "year": 2016,
+    "image": "images/poster-8535941f85e24d44.webp",
+    "source": "https://www.boxofficemojo.com/title/tt1211837/"
+  },
+  {
+    "title": "Guardians of the Galaxy Vol. 2",
+    "year": 2017,
+    "image": "images/poster-bdfd08f17cf63b3b.webp",
+    "source": "https://www.boxofficemojo.com/title/tt3896198/"
+  },
+  {
+    "title": "Spider-Man: Homecoming",
+    "year": 2017,
+    "image": "images/poster-6dfe5480e92601e9.webp",
+    "source": "https://www.boxofficemojo.com/title/tt2250912/"
+  },
+  {
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "image": "images/poster-74c84980ba20c861.webp",
+    "source": "https://www.boxofficemojo.com/title/tt3501632/"
+  },
+  {
+    "title": "Ant-Man and the Wasp",
+    "year": 2018,
+    "image": "images/poster-1bdc5edb45463cca.webp",
+    "source": "https://www.boxofficemojo.com/title/tt5095030/"
+  },
+  {
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "image": "images/poster-7d744e5b4fef81ee.webp",
+    "source": "https://www.boxofficemojo.com/title/tt4154756/"
+  },
+  {
+    "title": "Black Panther",
+    "year": 2018,
+    "image": "images/poster-a598c24b01f23f3f.webp",
+    "source": "https://www.boxofficemojo.com/title/tt1825683/"
+  },
+  {
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "image": "images/poster-0ca59f7dbb778571.webp",
+    "source": "https://www.boxofficemojo.com/title/tt4154796/"
+  },
+  {
+    "title": "Captain Marvel",
+    "year": 2019,
+    "image": "images/poster-8337f57e61c90ea8.webp",
+    "source": "https://www.boxofficemojo.com/title/tt4154664/"
+  },
+  {
+    "title": "Spider-Man: Far From Home",
+    "year": 2019,
+    "image": "images/poster-3c57206ec32859d1.webp",
+    "source": "https://www.boxofficemojo.com/title/tt6320628/"
+  },
+  {
+    "title": "Black Widow",
+    "year": 2021,
+    "image": "images/poster-cc1a1e41ad6cd8c2.webp",
+    "source": "https://www.boxofficemojo.com/title/tt3480822/"
+  },
+  {
+    "title": "Eternals",
+    "year": 2021,
+    "image": "images/poster-5ab4d7c4dd28a55d.webp",
+    "source": "https://www.boxofficemojo.com/title/tt9032400/"
+  },
+  {
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "image": "images/poster-d144b1692f69da60.webp",
+    "source": "https://www.boxofficemojo.com/title/tt9376612/"
+  },
+  {
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "image": "images/poster-e09f559116f71c90.webp",
+    "source": "https://www.boxofficemojo.com/title/tt10872600/"
+  },
+  {
+    "title": "Black Panther: Wakanda Forever",
+    "year": 2022,
+    "image": "images/poster-3b6b797a63d23326.webp",
+    "source": "https://www.boxofficemojo.com/title/tt9114286/"
+  },
+  {
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "image": "images/poster-a0d35d44de1a6280.webp",
+    "source": "https://www.boxofficemojo.com/title/tt9419884/"
+  },
+  {
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "image": "images/poster-6e31a6555b264795.webp",
+    "source": "https://www.boxofficemojo.com/title/tt10648342/"
+  },
+  {
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "year": 2023,
+    "image": "images/poster-290f2f000696b320.webp",
+    "source": "https://www.boxofficemojo.com/title/tt10954600/"
+  },
+  {
+    "title": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "image": "images/poster-8479ea0d154cf500.webp",
+    "source": "https://www.boxofficemojo.com/title/tt6791350/"
+  },
+  {
+    "title": "The Marvels",
+    "year": 2023,
+    "image": "images/poster-7f9d2581188fabfe.webp",
+    "source": "https://www.boxofficemojo.com/title/tt10676048/"
+  },
+  {
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "image": "images/poster-9a9fcc9697808174.webp",
+    "source": "https://www.boxofficemojo.com/title/tt6263850/"
+  },
+  {
+    "title": "Captain America: Brave New World",
+    "year": 2025,
+    "image": "images/poster-e9fc441fba24eb4f.webp",
+    "source": "https://www.boxofficemojo.com/title/tt14513804/"
+  },
+  {
+    "title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "image": "images/poster-ac3f4800b71956cd.webp",
+    "source": "https://www.boxofficemojo.com/title/tt10676052/"
+  },
+  {
+    "title": "Thunderbolts*",
+    "year": 2025,
+    "image": "images/poster-99e12509fbdc2d1a.webp",
+    "source": "https://www.boxofficemojo.com/title/tt20969586/"
+  },
+  {
+    "title": "28 Years Later: The Bone Temple",
+    "year": 2026,
+    "image": "images/poster-d75dbadc7a11b65e.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3982906117/"
+  },
+  {
+    "title": "Aakasamlo Oka Tara",
+    "year": 2026,
+    "image": "images/poster-429692cae5179ba9.webp",
+    "source": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+  },
+  {
+    "title": "Ach, diese Lücke, diese entsetzliche Lücke",
+    "year": 2026,
+    "image": "images/poster-8abc687d9b262202.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1430999813/"
+  },
+  {
+    "title": "Alias Rukmini",
+    "year": 2026,
+    "image": "images/poster-85298d6810c5289d.webp",
+    "source": "https://en.wikipedia.org/wiki/Alias_Rukmini"
+  },
+  {
+    "title": "All Wishes Come True!",
+    "year": 2026,
+    "image": "images/poster-097dfea8299ded6b.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1833128709/"
+  },
+  {
+    "title": "Artificial",
+    "year": 2026,
+    "image": "images/poster-4fe99196ac83e988.webp",
+    "source": "https://www.impawards.com/2026/artificial.html"
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "image": "images/poster-b7cd69255d45395d.webp",
+    "source": "https://movies.disney.com/avengers-doomsday"
+  },
+  {
+    "title": "Backrooms",
+    "year": 2026,
+    "image": "images/poster-026d508e7da42848.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1011503877/"
+  },
+  {
+    "title": "Being Towards Death",
+    "year": 2026,
+    "image": "images/poster-e79fd68051ee1ae5.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1817072389/"
+  },
+  {
+    "title": "Billie Eilish: Hit Me Hard and Soft",
+    "year": 2026,
+    "image": "images/poster-712855a00ca20b36.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr276189957/"
+  },
+  {
+    "title": "Blades of the Guardians",
+    "year": 2026,
+    "image": "images/poster-7cfda4f6a4938ddc.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1850430213/"
+  },
+  {
+    "title": "Buddy",
+    "year": 2026,
+    "image": "images/poster-0ea2e0a64f94e78c.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1129272069/"
+  },
+  {
+    "title": "By Any Means",
+    "year": 2026,
+    "image": "images/poster-555f71c17637222a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3863958277/"
+  },
+  {
+    "title": "Chiikawa the Movie: The Secret of Mermaid Island",
+    "year": 2026,
+    "image": "images/poster-73f1f795b659f7b2.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3812774661/"
+  },
+  {
+    "title": "Clayface",
+    "year": 2026,
+    "image": "images/poster-940d5946f4ec43f9.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr744968965/"
+  },
+  {
+    "title": "Colony",
+    "year": 2026,
+    "image": "images/poster-21bbd12a8311734e.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3645854469/"
+  },
+  {
+    "title": "Cosmic Princess Kaguya!",
+    "year": 2026,
+    "image": "images/poster-5a0eff8f7512d50e.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3460911877/"
+  },
+  {
+    "title": "Coyote vs. Acme",
+    "year": 2026,
+    "image": "images/poster-822821b91693c980.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3300545029/"
+  },
+  {
+    "title": "Crime 101",
+    "year": 2026,
+    "image": "images/poster-89f72fce0278d28a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr276058885/"
+  },
+  {
+    "title": "De Gaulle: Liberté",
+    "year": 2026,
+    "image": "images/poster-401fdcb802907153.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1129075461/"
+  },
+  {
+    "title": "De Gaulle: Résistance",
+    "year": 2026,
+    "image": "images/poster-2ad835912c2c26ee.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1531794181/"
+  },
+  {
+    "title": "Dear You",
+    "year": 2026,
+    "image": "images/poster-3be33dacac2b13a7.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1867404037/"
+  },
+  {
+    "title": "Dhurandhar: The Revenge",
+    "year": 2026,
+    "image": "images/poster-4e83075173c52d88.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1296651013/"
+  },
+  {
+    "title": "Digger",
+    "year": 2026,
+    "image": "images/poster-fb6231bfa1ff125f.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2338738949/"
+  },
+  {
+    "title": "Disclosure Day",
+    "year": 2026,
+    "image": "images/poster-1cc067191c8236eb.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr426332933/"
+  },
+  {
+    "title": "Don't Look Back in Anger",
+    "year": 2026,
+    "image": "images/poster-7b367be92598a489.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr525095685/"
+  },
+  {
+    "title": "Drishyam: The Conclusion",
+    "year": 2026,
+    "image": "images/poster-9055a4448893b00a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2017940229/"
+  },
+  {
+    "title": "Drummer Boy",
+    "year": 2026,
+    "image": "images/poster-4106e47643bbdec9.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1933792005/"
+  },
+  {
+    "title": "Dune: Part Three",
+    "year": 2026,
+    "image": "images/poster-776abd406c2443c8.webp",
+    "source": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+  },
+  {
+    "title": "Ebenezer",
+    "year": 2026,
+    "image": "images/poster-66e1d96b1917190a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1215320837/"
+  },
+  {
+    "title": "Epic: Elvis Presley in Concert",
+    "year": 2026,
+    "image": "images/poster-0884ecf88372c811.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2507494149/"
+  },
+  {
+    "title": "Flavia",
+    "year": 2026,
+    "image": "images/poster-e2eb6a168ec953a8.webp",
+    "source": "https://www.impawards.com/2026/flavia.html"
+  },
+  {
+    "title": "Forgotten Island",
+    "year": 2026,
+    "image": "images/poster-24b4faba2ed63f7b.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr310006533/"
+  },
+  {
+    "title": "GOAT",
+    "year": 2026,
+    "image": "images/poster-9a343b2efff547b3.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2825409285/"
+  },
+  {
+    "title": "Ghost Soldier",
+    "year": 2026,
+    "image": "images/poster-fb21c7fa2c955789.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr104944389/"
+  },
+  {
+    "title": "Ghosts: The Possession of Button House",
+    "year": 2026,
+    "image": "images/poster-7c641a4ef589d5b3.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2638238469/"
+  },
+  {
+    "title": "Godzilla Minus Zero",
+    "year": 2026,
+    "image": "images/poster-b2e1885aa68c9733.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr678712069/"
+  },
+  {
+    "title": "Gunmaaster G9",
+    "year": 2026,
+    "image": "images/poster-7c4b385a0865f3ed.webp",
+    "source": "https://en.wikipedia.org/wiki/Gunmaaster_G9"
+  },
+  {
+    "title": "Hadestown: The Musical",
+    "year": 2026,
+    "image": "images/poster-533784707077f31c.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1396921093/"
+  },
+  {
+    "title": "Hanuman Ansh",
+    "year": 2026,
+    "image": "images/poster-7a326a6ae107cc7a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2202030853/"
+  },
+  {
+    "title": "Heart of the Beast",
+    "year": 2026,
+    "image": "images/poster-4982547537be83bd.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2035176197/"
+  },
+  {
+    "title": "Hexed",
+    "year": 2026,
+    "image": "images/poster-627f6169145e94f1.webp",
+    "source": "https://movies.disney.com/hexed"
+  },
+  {
+    "title": "Hokum",
+    "year": 2026,
+    "image": "images/poster-0063aa0c3b7c8ef8.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2622051077/"
+  },
+  {
+    "title": "Hope",
+    "year": 2026,
+    "image": "images/poster-8ba8dcf8512e8b65.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3007533829/"
+  },
+  {
+    "title": "Hoppers",
+    "year": 2026,
+    "image": "images/poster-3737bd8d8394e13d.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3213185541/"
+  },
+  {
+    "title": "How to Make a Killing",
+    "year": 2026,
+    "image": "images/poster-8df38878dd898e49.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1081496325/"
+  },
+  {
+    "title": "How to Rob a Bank",
+    "year": 2026,
+    "image": "images/poster-d0cc0c8b26c764bf.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3410776837/"
+  },
+  {
+    "title": "Humint",
+    "year": 2026,
+    "image": "images/poster-c8665f1ea702d280.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr508252933/"
+  },
+  {
+    "title": "I Can Only Imagine 2",
+    "year": 2026,
+    "image": "images/poster-f5cab4909c6a9176.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1367036677/"
+  },
+  {
+    "title": "I Know Who You Are",
+    "year": 2026,
+    "image": "images/poster-97514b5a07ce5814.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2941014789/"
+  },
+  {
+    "title": "I Love Boosters",
+    "year": 2026,
+    "image": "images/poster-0fc14b20b47ddae5.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3074970373/"
+  },
+  {
+    "title": "I Play Rocky",
+    "year": 2026,
+    "image": "images/poster-ae87604bc65b2870.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr474698501/"
+  },
+  {
+    "title": "It's OK",
+    "year": 2026,
+    "image": "images/poster-727dbaf0c211dcf4.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1397707525/"
+  },
+  {
+    "title": "Jailer 2",
+    "year": 2026,
+    "image": "images/poster-d9bfbc26d44009f0.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr272716549/"
+  },
+  {
+    "title": "Jumanji: Open World",
+    "year": 2026,
+    "image": "images/poster-da92d8b93829cb77.webp",
+    "source": "https://en.wikipedia.org/wiki/Jumanji:_Open_World"
+  },
+  {
+    "title": "Just an Illusion",
+    "year": 2026,
+    "image": "images/poster-55ba5fddefb7ba9c.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1280267013/"
+  },
+  {
+    "title": "King",
+    "year": 2026,
+    "image": "images/poster-634a43d4eca6b0c0.webp",
+    "source": "https://www.redchillies.com/movies/king"
+  },
+  {
+    "title": "Kingdom 5",
+    "year": 2026,
+    "image": "images/poster-6b0064c99b8d1f1b.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr625169157/"
+  },
+  {
+    "title": "La bola negra",
+    "year": 2026,
+    "image": "images/poster-5aa8ffb888010730.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr826430213/"
+  },
+  {
+    "title": "Masters of the Universe",
+    "year": 2026,
+    "image": "images/poster-60da8f9ff475ca52.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3793179141/"
+  },
+  {
+    "title": "Michael",
+    "year": 2026,
+    "image": "images/poster-cb5fd45a49aa3c66.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3549843973/"
+  },
+  {
+    "title": "Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe",
+    "year": 2026,
+    "image": "images/poster-0a6b9283b1431ba6.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr122376965/"
+  },
+  {
+    "title": "Mookuthi Amman 2",
+    "year": 2026,
+    "image": "images/poster-5ac058b2e00a67da.webp",
+    "source": "https://en.wikipedia.org/wiki/Mookuthi_Amman_2"
+  },
+  {
+    "title": "Mr. Irrelevant",
+    "year": 2026,
+    "image": "images/poster-7b92e87ba2bf44e8.webp",
+    "source": "https://www.impawards.com/2026/mr_irrelevant.html"
+  },
+  {
+    "title": "Naza",
+    "year": 2026,
+    "image": "images/poster-4060c359288b1bc4.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3779547909/"
+  },
+  {
+    "title": "Night King",
+    "year": 2026,
+    "image": "images/poster-5ab25ca69a9d2c53.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr222974725/"
+  },
+  {
+    "title": "OM Chapter 1: Udhiram",
+    "year": 2026,
+    "image": "images/poster-011b66d2082ccf4b.webp",
+    "source": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole"
+  },
+  {
+    "title": "Once Upon a Time in the Middle East",
+    "year": 2026,
+    "image": "images/poster-f81f7d30c5688d8a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr440554245/"
+  },
+  {
+    "title": "Pegasus 3",
+    "year": 2026,
+    "image": "images/poster-6d22944a679adca5.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3427357445/"
+  },
+  {
+    "title": "Pressure",
+    "year": 2026,
+    "image": "images/poster-4682f95a07c9eaa0.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1766544133/"
+  },
+  {
+    "title": "Primetime",
+    "year": 2026,
+    "image": "images/poster-e4e280f28b6fc5dd.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1044599557/"
+  },
+  {
+    "title": "Project Hail Mary",
+    "year": 2026,
+    "image": "images/poster-06b3bf3acddc4bc7.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2625458949/"
+  },
+  {
+    "title": "Puella Magi Madoka Magica the Movie -Walpurgisnacht Rising-",
+    "year": 2026,
+    "image": "images/poster-011a54933efefb9a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3862975237/"
+  },
+  {
+    "title": "Race to Monte Carlo",
+    "year": 2026,
+    "image": "images/poster-4a11204af59c0c95.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2554745605/"
+  },
+  {
+    "title": "Ramayana",
+    "year": 2026,
+    "image": "images/poster-47b6cdaa2ddea2ab.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr21058309/"
+  },
+  {
+    "title": "Ready or Not 2: Here I Come",
+    "year": 2026,
+    "image": "images/poster-65328bb4bcd1e4c3.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2491372293/"
+  },
+  {
+    "title": "Reminders of Him",
+    "year": 2026,
+    "image": "images/poster-4385d97dc0909959.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2908902149/"
+  },
+  {
+    "title": "Resident Evil",
+    "year": 2026,
+    "image": "images/poster-db2fb0320bb238d2.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3598406405/"
+  },
+  {
+    "title": "Santiago: The Camino Therapy",
+    "year": 2026,
+    "image": "images/poster-ca9765459ec59cdf.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr21517061/"
+  },
+  {
+    "title": "Scene",
+    "year": 2026,
+    "image": "images/poster-d3b81f2f5e7b0d04.webp",
+    "source": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+  },
+  {
+    "title": "Send Help",
+    "year": 2026,
+    "image": "images/poster-a90cf4a0b18cf57e.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3211023109/"
+  },
+  {
+    "title": "Sense and Sensibility",
+    "year": 2026,
+    "image": "images/poster-0ba7352d62b1a34e.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3010876165/"
+  },
+  {
+    "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "year": 2026,
+    "image": "images/poster-f302e44b3403f643.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr927552261/"
+  },
+  {
+    "title": "Solo Mio",
+    "year": 2026,
+    "image": "images/poster-a7b065bf251f4374.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr142365445/"
+  },
+  {
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "image": "images/poster-799452f6f965d6ea.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3277935365/"
+  },
+  {
+    "title": "Star Wars: The Mandalorian and Grogu",
+    "year": 2026,
+    "image": "images/poster-88d493bb1de3cda0.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr577458949/"
+  },
+  {
+    "title": "Steckerlfischfiasko",
+    "year": 2026,
+    "image": "images/poster-50c3b84bcdb31c91.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3846263557/"
+  },
+  {
+    "title": "Stray Kids: The Dominate Experience",
+    "year": 2026,
+    "image": "images/poster-1d6139a1f5c5c535.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr21713669/"
+  },
+  {
+    "title": "Svadba",
+    "year": 2026,
+    "image": "images/poster-35d7095967de9b5c.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2303415045/"
+  },
+  {
+    "title": "Tad and the Magic Lamp",
+    "year": 2026,
+    "image": "images/poster-9018cd254105d0a6.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2189120261/"
+  },
+  {
+    "title": "The Amazing Digital Circus: The Last Act",
+    "year": 2026,
+    "image": "images/poster-1a220ce06e6b9c6f.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1280135941/"
+  },
+  {
+    "title": "The Angry Birds Movie 3",
+    "year": 2026,
+    "image": "images/poster-3c7f0d0e005583d4.webp",
+    "source": "https://en.wikipedia.org/wiki/The_Angry_Birds_Movie_3"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "year": 2026,
+    "image": "images/poster-cf3f8282882cf783.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr362041861/"
+  },
+  {
+    "title": "The Drama",
+    "year": 2026,
+    "image": "images/poster-4794ca79b161d31b.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr913396485/"
+  },
+  {
+    "title": "The Gallerist",
+    "year": 2026,
+    "image": "images/poster-0a809bf423cad469.webp",
+    "source": "https://www.impawards.com/2026/gallerist.html"
+  },
+  {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "year": 2026,
+    "image": "images/poster-0c220114a11758fd.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1533563653/"
+  },
+  {
+    "title": "The Invite",
+    "year": 2026,
+    "image": "images/poster-c07151eee160a07a.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr709513989/"
+  },
+  {
+    "title": "The King’s Warden",
+    "year": 2026,
+    "image": "images/poster-00e62cc3366f9068.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2353746693/"
+  },
+  {
+    "title": "The Odyssey",
+    "year": 2026,
+    "image": "images/poster-7ce0853433479949.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr359027461/"
+  },
+  {
+    "title": "The Sheep Detectives",
+    "year": 2026,
+    "image": "images/poster-4fb9962b493eb6ec.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2691650309/"
+  },
+  {
+    "title": "The Social Reckoning",
+    "year": 2026,
+    "image": "images/poster-96889c78800bd623.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr980570885/"
+  },
+  {
+    "title": "The Three Kingdoms Part 1: The Battle for Luoyang",
+    "year": 2026,
+    "image": "images/poster-c5fcbc81a37eda46.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3460518661/"
+  },
+  {
+    "title": "Tony",
+    "year": 2026,
+    "image": "images/poster-011b1743357f3f38.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3662566149/"
+  },
+  {
+    "title": "Toy Story 5",
+    "year": 2026,
+    "image": "images/poster-6f9e57dc779564e6.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr594236165/"
+  },
+  {
+    "title": "Traces of Justice",
+    "year": 2026,
+    "image": "images/poster-23f41db4775be873.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1850168069/"
+  },
+  {
+    "title": "Train",
+    "year": 2026,
+    "image": "images/poster-ec7c15f7ebbeff5b.webp",
+    "source": "https://en.wikipedia.org/wiki/Train_(2026_film)"
+  },
+  {
+    "title": "Tuner",
+    "year": 2026,
+    "image": "images/poster-f927b03a1e621d70.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1014256389/"
+  },
+  {
+    "title": "V",
+    "year": 2026,
+    "image": "images/poster-e53e3ef1bfdc7ac2.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr4266087173/"
+  },
+  {
+    "title": "Vanishing Point",
+    "year": 2026,
+    "image": "images/poster-28d5aa3f2a878d35.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr1850626821/"
+  },
+  {
+    "title": "Violent Night 2",
+    "year": 2026,
+    "image": "images/poster-93fae5642fb41976.webp",
+    "source": "https://en.wikipedia.org/wiki/Violent_Night_2"
+  },
+  {
+    "title": "Vishwanath and Sons",
+    "year": 2026,
+    "image": "images/poster-d07c75d16308f53d.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr121787141/"
+  },
+  {
+    "title": "Werwulf",
+    "year": 2026,
+    "image": "images/poster-a82e63cf5e9a788a.webp",
+    "source": "https://www.impawards.com/2026/werwulf.html"
+  },
+  {
+    "title": "Whalefall",
+    "year": 2026,
+    "image": "images/poster-9acfe4865e1f5129.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr243094277/"
+  },
+  {
+    "title": "Wicker",
+    "year": 2026,
+    "image": "images/poster-f8273ef0792b3498.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3360445189/"
+  },
+  {
+    "title": "Wild Horse Nine",
+    "year": 2026,
+    "image": "images/poster-f98c918ec5e10262.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2219463429/"
+  },
+  {
+    "title": "Wildwood",
+    "year": 2026,
+    "image": "images/poster-1cbd38ab08606260.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3259781893/"
+  },
+  {
+    "title": "Yeh Prem Mol Liya",
+    "year": 2026,
+    "image": "images/poster-da6155d2707b5675.webp",
+    "source": "https://en.wikipedia.org/wiki/Yeh_Prem_Mol_Liya"
+  },
+  {
+    "title": "You Can See Everything",
+    "year": 2026,
+    "image": "images/poster-b3b264da6b467939.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3393213189/"
+  },
+  {
+    "title": "You, Like a Star",
+    "year": 2026,
+    "image": "images/poster-cc269808e0625521.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr2386973445/"
+  },
+  {
+    "title": "Young Washington",
+    "year": 2026,
+    "image": "images/poster-b80ab84889a4c844.webp",
+    "source": "https://www.boxofficemojo.com/releasegroup/gr3041481477/"
+  },
+  {
+    "title": "Children of Blood and Bone",
+    "year": 2027,
+    "image": "images/poster-37e7f4829750d982.webp",
+    "source": "https://www.impawards.com/2027/children_of_blood_and_bone.html"
+  },
+  {
+    "title": "Ice Age: Boiling Point",
+    "year": 2027,
+    "image": "images/poster-1affd7105a4f9751.webp",
+    "source": "https://movies.disney.com/ice-age-boiling-point"
+  },
+  {
+    "title": "Narnia: The Magician’s Nephew",
+    "year": 2027,
+    "image": "images/poster-a025c568e92bb9ad.webp",
+    "source": "https://www.impawards.com/2027/narnia_the_magicians_nephew.html"
+  },
+  {
+    "title": "Shrek 5",
+    "year": 2027,
+    "image": "images/poster-be4834d0139b7d65.webp",
+    "source": "https://en.wikipedia.org/wiki/Shrek_5"
+  },
+  {
+    "title": "The Beekeeper 2",
+    "year": 2027,
+    "image": "images/poster-73e36ab849f55fe0.webp",
+    "source": "https://www.impawards.com/2027/beekeeper_two.html"
+  }
+]

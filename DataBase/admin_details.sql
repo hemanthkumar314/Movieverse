@@ -28,7 +28,7 @@ SET time_zone = "+00:00";
 --
 
 CREATE TABLE `admin_details` (
-  `admin_id` int(4) NOT NULL,
+  `admin_id` int(4) NOT NULL AUTO_INCREMENT PRIMARY KEY,
   `name` varchar(150) NOT NULL,
   `email` varchar(250) NOT NULL,
   `password` varchar(200) NOT NULL,
@@ -39,11 +39,7 @@ CREATE TABLE `admin_details` (
 -- Dumping data for table `admin_details`
 --
 
-INSERT INTO `admin_details` (`admin_id`, `name`, `email`, `password`, `phone`) VALUES
-(1, 'Rohith', 'rohithpamidimarri2@gmail.com', 'Rohith@123', '9390608682'),
-(2, 'Bablu', 'bablu@gmail.com', 'bablu@123', '8919179551'),
-(3, 'Hemanth', 'hemanth2004@gmail.com', 'hemanth@123', '8341947634'),
-(4, 'Vishwagna', 'vishwagna@gmail.com', 'vishwagna@123', '8019707493');
+-- Account seed data removed. Create accounts locally.
 
 --
 -- Indexes for dumped tables
@@ -52,18 +48,6 @@ INSERT INTO `admin_details` (`admin_id`, `name`, `email`, `password`, `phone`) V
 --
 -- Indexes for table `admin_details`
 --
-ALTER TABLE `admin_details`
-  ADD PRIMARY KEY (`admin_id`);
-
---
--- AUTO_INCREMENT for dumped tables
---
-
---
--- AUTO_INCREMENT for table `admin_details`
---
-ALTER TABLE `admin_details`
-  MODIFY `admin_id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

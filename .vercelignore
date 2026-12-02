@@ -1,0 +1,6 @@
+.git
+.local
+.env*
+uploads
+tests
+DEVELOPMENT_REVIEW.txt

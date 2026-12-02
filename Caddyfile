@@ -1,0 +1,25 @@
+{
+    auto_https off
+}
+
+:{$PORT:80} {
+    root * /app
+    encode zstd gzip
+    route {
+        @upload path_regexp poster "^/uploads/((?:[a-f0-9]{32}|[a-f0-9]{48})[.](?:jpg|png|webp))$"
+        rewrite @upload /poster.php?name={re.poster.1}
+        @home path /
+        rewrite @home /index.php
+        @pages path /index.php /welcome.php /display.php /genre.php /account.php /marvel.php /edit.php /mov_update.php /rate.php /forget.php /update.php /logout.php /backend.php /poster.php
+        handle @pages {
+            php_server {
+                try_files {path}
+            }
+        }
+        @assets path_regexp assets "^/(?:css/[a-zA-Z0-9_.-]+[.]css|fonts/(?:dm-sans|manrope)[.]woff2|(?:data|account-menu)[.]js|images/[a-zA-Z0-9_&. -]+[.](?:jpe?g|png|webp|gif|svg|mp4))$"
+        handle @assets {
+            file_server
+        }
+        respond "Not found." 404
+    }
+}

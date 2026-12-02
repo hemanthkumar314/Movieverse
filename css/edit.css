@@ -1,103 +1,69 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
- .btn1{
-  background-color: black;
-  border-radius: 5%;
-    border: 3px solid #CC00CC;
-    color:#CC00CC;
-    font-size: 25px;
-    padding: 10px 20px;
-    margin-left:150px;
-    margin-right: 10px;
-   margin-top: 25px;
-    
-}
- .btn2{
-  background-color: black;
-    border-radius: 5%;
-    border: 3px solid #CC00CC;
-    color:#CC00CC;
-    font-size: 25px;
-    padding: 10px 20px;
-    margin-left: 20px;
-    margin-right: 100px;
-    margin-top: 25px;
-    
+* {
+  box-sizing: border-box;
 }
 
-.btn1:hover {
-  background-color: white;
-  border-radius: 5%;
-    color: black;
-    border: 3px solid  #CC00CC;
-    transition: all 0.3s ease 0s;
-}
-.btn2:hover {
-  background-color: white;
-  border-radius: 5%;
-    color: black;
-    border: 3px solid  #CC00CC;
-    transition: all 0.3s ease 0s;
-}
-.container
-{
-    font-family: Georgia,serif;
-    background-image: linear-gradient(to right, #CC00CC , #660066);
-    color: black;
-    height: 170px;
-    width: 600px;
-    margin-left: auto;
-    margin-right: auto;
-    padding:20px;
-    text-align: center;
-    margin-top: 15%;
-}
-
-p{
-    margin-left: -40px;
-    font-family: Georgia,serif;
-    color:black;
-    font-size: 150%;
-   
-}
-.sub
-{
-    display: flex;
-
-}
 body {
-    background: black;
-    text-align: center;
-    color:#FFF;
-    font-family: Georgia,serif;
-  }
-  .info
-  {
-    background-color: grey;
-    font-size: 20px;
-    color:#FFF;
-    width:1000px;
-    margin-left: 20px;
-    padding:5px;
-    height:80px;
-    margin-top: 50px;
-    text-align: left;
-  }
-  table{
-    background-color: grey;
-    color:#FFF;
-    padding:10px;
-    margin: 10px;
-  }
-  td{
-    padding: 5px;
-    background-color: lightgrey;
-    color:#CC00CC;
-    width: 80px;
-    margin:2px;
-    height:100px;
+  margin: 0;
+  padding: clamp(24px, 8vh, 96px) 16px;
+  background: #000;
+  color: #fff;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
 
+.edit-panel {
+  width: min(100%, 40rem);
+  margin-inline: auto;
+  padding: clamp(20px, 5vw, 40px);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #850085, #510051);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.edit-panel h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 4vw, 1.75rem);
+  line-height: 1.3;
+}
+
+.edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-block: 24px 16px;
+}
+
+.edit-actions button,
+.cancel-link {
+  display: inline-block;
+  padding: 10px 16px;
+  color: inherit;
+}
+
+.edit-actions button {
+  border: 1px solid #eaa9ea;
+  border-radius: 6px;
+  background: #210021;
+  font: inherit;
+  cursor: pointer;
+}
+
+.edit-actions button:hover {
+  background: #400040;
+}
+
+.edit-panel :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 400px) {
+  .edit-actions {
+    flex-direction: column;
   }
-  .desc
-  {
-    width:350px;
+
+  .edit-actions button {
+    width: 100%;
   }
+}
